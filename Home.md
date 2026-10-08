@@ -4,7 +4,7 @@ Welcome to the official **Agentic Awesome Skills — Swiss Army Knife Edition** 
 
 The all-in-one **Swiss Army Knife for AI Coding Agents**: 2,764+ verified agent skills, 59 curated domain bundles, 1,321 free developer tools, Model Context Protocol (MCP) integrations, AST malware protection, and autonomous Google Jules maintenance.
 
-*Maintained autonomously by `moneymakershorts7-bit`, continuously synced with upstream `sickn33/agentic-awesome-skills`.*
+*An autonomous, hardened distribution modified and maintained by **The Machine** (`moneymakershorts7-bit`), continuously synced with upstream `sickn33/agentic-awesome-skills`.*
 
 [![Skills Total](https://img.shields.io/badge/Verified_Skills-2764+-blue.svg)](Skills-Catalog)
 [![Curated Bundles](https://img.shields.io/badge/Curated_Bundles-59+-green.svg)](Editorial-Bundles)
@@ -77,6 +77,4 @@ npx agentic-awesome-skills bundle install aas-security-operations
 3. **Strict Grounding & Veracity**: Zero hallucination, absolute factual verification, and honest error reporting.
 4. **Autonomous Sentinel**: Daily discovery scouts GitHub and Google Jules continuously heals, verifies, and updates documentation.
 
----
-
-> ℹ️ *Wiki synchronized automatically on 2026-10-08 by Google Jules Maintainer Sentinel.*
+> ℹ️ *Wiki synchronized automatically on 2026-10-08 by **The Machine** & Google Jules Maintainer Sentinel.*
