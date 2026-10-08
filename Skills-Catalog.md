@@ -1,5 +1,5 @@
 # 📖 Agentic Skills Catalog
-This page indexes all **2,764** verified agent skills available in the repository.
+This page indexes all **2,772** verified agent skills available in the repository.
 Skills are formatted following the Agent Skill Specification with valid YAML frontmatter, deterministic triggers, risk ratings, and progressive disclosure references.
 
 ## 📊 Categories Overview
@@ -56,6 +56,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | [**Test-Automation**](#test-automation) | `9` | Domain skills for test-automation |
 | [**Agent-Squad**](#agent-squad) | `8` | Domain skills for agent-squad |
 | [**Operations**](#operations) | `8` | Domain skills for operations |
+| [**Reasoning-And-Analysis**](#reasoning-and-analysis) | `8` | Domain skills for reasoning-and-analysis |
 | [**Data-Science**](#data-science) | `8` | Domain skills for data-science |
 | [**Memory**](#memory) | `7` | Domain skills for memory |
 | [**Developer-Tools**](#developer-tools) | `7` | Domain skills for developer-tools |
@@ -3133,6 +3134,23 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`powershell-windows`** | `CRITICAL` | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. | [powershell-windows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/powershell-windows/SKILL.md) |
 | **`pre-release-review`** | `SAFE` | Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers. | [pre-release-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pre-release-review/SKILL.md) |
 | **`vps-server-management`** | `CRITICAL` | Manage authorized VPS hosts and server-side agents through cautious SSH and operations workflows. | [vps-server-management](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vps-server-management/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="reasoning-and-analysis"></a>📂 Reasoning-And-Analysis (8)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`cove-reasoning`** | `SAFE` | Execute 4-stage Chain-of-Verification (CoVe) to eliminate LLM hallucinations, decouple fact-checking from generation bias, and produce st... | [cove-reasoning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cove-reasoning/SKILL.md) |
+| **`cumulative-reasoning`** | `SAFE` | Cumulative Reasoning (CR) breaks complex problem solving into a Directed Acyclic Graph (DAG) of verified lemmas and propositions via Prop... | [cumulative-reasoning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cumulative-reasoning/SKILL.md) |
+| **`lats-agent-search`** | `SAFE` | Language Agent Tree Search (LATS) unifies Monte Carlo Tree Search (MCTS), reasoning, action execution, and environmental reflection. Use ... | [lats-agent-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lats-agent-search/SKILL.md) |
+| **`metacognitive-evaluator`** | `SAFE` | Metacognitive Evaluator computes Semantic Entropy H(S) and calibrates epistemic uncertainty over candidate outputs. Use before making hig... | [metacognitive-evaluator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/metacognitive-evaluator/SKILL.md) |
+| **`neuro-symbolic-verifier`** | `SAFE` | Neuro-Symbolic Verifier extracts formal Hoare Triple contracts and loop invariants, proving total correctness via SMT solvers (Z3 / Dafny... | [neuro-symbolic-verifier](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/neuro-symbolic-verifier/SKILL.md) |
+| **`sprout-backtracking`** | `SAFE` | SPROUT (Snapshot-based Rollout) enables agents to take lightweight filesystem and context checkpoints after every tool step, scoring prog... | [sprout-backtracking](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/sprout-backtracking/SKILL.md) |
+| **`test-time-budgeting`** | `SAFE` | Adaptive Test-Time Compute Allocation & Budget Forcing dynamically budgets reasoning tokens based on predicted problem difficulty and enf... | [test-time-budgeting](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-time-budgeting/SKILL.md) |
+| **`turbo-quant`** | `SAFE` | Compress agent episodic memory, KV-cache tensors, and execute sub-millisecond vector routing over 2,700+ skills using Google TurboQuant (... | [turbo-quant](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/turbo-quant/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 

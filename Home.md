@@ -6,7 +6,7 @@ The all-in-one **Swiss Army Knife for AI Coding Agents**: 2,764+ verified agent 
 
 *An autonomous, hardened distribution modified and maintained by **The Machine** (`moneymakershorts7-bit`), continuously synced with upstream `sickn33/agentic-awesome-skills`.*
 
-[![Skills Total](https://img.shields.io/badge/Verified_Skills-2764+-blue.svg)](Skills-Catalog)
+[![Skills Total](https://img.shields.io/badge/Verified_Skills-2772+-blue.svg)](Skills-Catalog)
 [![Curated Bundles](https://img.shields.io/badge/Curated_Bundles-59+-green.svg)](Editorial-Bundles)
 [![Free Dev Tools](https://img.shields.io/badge/Free_Dev_Tools-1321+-orange.svg)](Free-For-Dev-Directory)
 [![Version](https://img.shields.io/badge/Edition-Swiss_Army_Knife_V18.12.0-purple.svg)](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/releases)
@@ -18,7 +18,7 @@ The all-in-one **Swiss Army Knife for AI Coding Agents**: 2,764+ verified agent 
 
 | Section | Description |
 | :--- | :--- |
-| 📚 **[Skills Catalog](Skills-Catalog)** | Complete browsable directory of all **2,764** indexed skills grouped by category. |
+| 📚 **[Skills Catalog](Skills-Catalog)** | Complete browsable directory of all **2,772** indexed skills grouped by category. |
 | 📦 **[Editorial Bundles](Editorial-Bundles)** | **59** curated domain stacks (DevOps, Security, Mobile, AI/ML, Fullstack). |
 | 🔭 **[Daily Discovery Log](Daily-Discovery)** | Daily automated scouting reports of newly released skills & MCP servers. |
 | 🆓 **[Free-For-Dev Directory](Free-For-Dev-Directory)** | Indexed knowledge base of **1,321** developer tools with free tiers. |
