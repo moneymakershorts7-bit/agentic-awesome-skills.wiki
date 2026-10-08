@@ -1,4 +1,4 @@
-### 🧠 Agentic Awesome Skills
+### 🇨🇭 AAS Swiss Army Knife
 * **[🏠 Home](Home)**
 * **[🏗️ Architecture & Principles](Home#%EF%B8%8F-architecture--security-principles)**
 

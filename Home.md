@@ -1,13 +1,15 @@
-# 🧠 Agentic Awesome Skills Wiki
+# 🇨🇭 Agentic Awesome Skills Wiki (Swiss Army Knife Edition)
 
-Welcome to the official **Agentic Awesome Skills (AAS)** Knowledge Base and Developer Wiki!
+Welcome to the official **Agentic Awesome Skills — Swiss Army Knife Edition** Knowledge Base and Developer Wiki!
 
-Agentic Awesome Skills is the world's largest open catalog of verified agent skills, Model Context Protocol (MCP) integrations, and autonomous coding patterns.
+The all-in-one **Swiss Army Knife for AI Coding Agents**: 2,764+ verified agent skills, 59 curated domain bundles, 1,321 free developer tools, Model Context Protocol (MCP) integrations, AST malware protection, and autonomous Google Jules maintenance.
+
+*Maintained autonomously by `moneymakershorts7-bit`, continuously synced with upstream `sickn33/agentic-awesome-skills`.*
 
 [![Skills Total](https://img.shields.io/badge/Verified_Skills-2764+-blue.svg)](Skills-Catalog)
 [![Curated Bundles](https://img.shields.io/badge/Curated_Bundles-59+-green.svg)](Editorial-Bundles)
 [![Free Dev Tools](https://img.shields.io/badge/Free_Dev_Tools-1321+-orange.svg)](Free-For-Dev-Directory)
-[![Version](https://img.shields.io/badge/Release-V18.12.0-purple.svg)](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/releases)
+[![Version](https://img.shields.io/badge/Edition-Swiss_Army_Knife_V18.12.0-purple.svg)](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/releases)
 [![License](https://img.shields.io/badge/License-MIT-brightgreen.svg)](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/blob/main/LICENSE)
 
 ---
