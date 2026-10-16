@@ -1,15 +1,15 @@
 # 📖 Agentic Skills Catalog
-This page indexes all **2,798** verified agent skills available in the repository.
+This page indexes all **2,868** verified agent skills available in the repository.
 Skills are formatted following the Agent Skill Specification with valid YAML frontmatter, deterministic triggers, risk ratings, and progressive disclosure references.
 
 ## 📊 Categories Overview
 
 | Category | Skills Count | Primary Domain |
 | :--- | :---: | :--- |
-| [**Security**](#security) | `270` | Domain skills for security |
-| [**Development**](#development) | `222` | Domain skills for development |
+| [**Security**](#security) | `271` | Domain skills for security |
+| [**Development**](#development) | `221` | Domain skills for development |
 | [**Business**](#business) | `178` | Domain skills for business |
-| [**Devops**](#devops) | `167` | Domain skills for devops |
+| [**Devops**](#devops) | `168` | Domain skills for devops |
 | [**Cloud**](#cloud) | `147` | Domain skills for cloud |
 | [**Ai-Ml**](#ai-ml) | `140` | Domain skills for ai-ml |
 | [**Marketing**](#marketing) | `114` | Domain skills for marketing |
@@ -17,35 +17,36 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | [**Web-Development**](#web-development) | `71` | Domain skills for web-development |
 | [**Workflow**](#workflow) | `69` | Domain skills for workflow |
 | [**Automation**](#automation) | `64` | Domain skills for automation |
-| [**Uncategorized**](#uncategorized) | `55` | Domain skills for uncategorized |
+| [**Uncategorized**](#uncategorized) | `58` | Domain skills for uncategorized |
 | [**Productivity**](#productivity) | `50` | Domain skills for productivity |
+| [**Testing**](#testing) | `49` | Domain skills for testing |
 | [**Backend**](#backend) | `49` | Domain skills for backend |
+| [**Design**](#design) | `48` | Domain skills for design |
 | [**Design-It**](#design-it) | `48` | Domain skills for design-it |
-| [**Testing**](#testing) | `47` | Domain skills for testing |
 | [**Media**](#media) | `47` | Domain skills for media |
 | [**Code-Quality**](#code-quality) | `44` | Domain skills for code-quality |
+| [**Mobile**](#mobile) | `43` | Domain skills for mobile |
 | [**Api-Integration**](#api-integration) | `42` | Domain skills for api-integration |
-| [**Design**](#design) | `42` | Domain skills for design |
 | [**Data**](#data) | `42` | Domain skills for data |
-| [**Mobile**](#mobile) | `38` | Domain skills for mobile |
-| [**Meta**](#meta) | `38` | Domain skills for meta |
-| [**Frontend**](#frontend) | `37` | Domain skills for frontend |
-| [**Agent-Orchestration**](#agent-orchestration) | `36` | Domain skills for agent-orchestration |
+| [**Frontend**](#frontend) | `38` | Domain skills for frontend |
+| [**Agent-Orchestration**](#agent-orchestration) | `37` | Domain skills for agent-orchestration |
+| [**Meta**](#meta) | `37` | Domain skills for meta |
 | [**Architecture**](#architecture) | `36` | Domain skills for architecture |
 | [**Seo**](#seo) | `33` | Domain skills for seo |
 | [**Project-Management**](#project-management) | `31` | Domain skills for project-management |
+| [**Engineering**](#engineering) | `26` | Domain skills for engineering |
+| [**Research**](#research) | `25` | Domain skills for research |
 | [**Ai-Agents**](#ai-agents) | `24` | Domain skills for ai-agents |
-| [**Research**](#research) | `23` | Domain skills for research |
-| [**Engineering**](#engineering) | `21` | Domain skills for engineering |
+| [**Memory**](#memory) | `22` | Domain skills for memory |
 | [**Database**](#database) | `21` | Domain skills for database |
 | [**Game-Development**](#game-development) | `20` | Domain skills for game-development |
-| [**Data-Ai**](#data-ai) | `18` | Domain skills for data-ai |
 | [**Reliability**](#reliability) | `18` | Domain skills for reliability |
 | [**Finance**](#finance) | `18` | Domain skills for finance |
 | [**Code**](#code) | `18` | Domain skills for code |
 | [**Health**](#health) | `18` | Domain skills for health |
 | [**Granular-Workflow-Bundle**](#granular-workflow-bundle) | `16` | Domain skills for granular-workflow-bundle |
 | [**Super-Code**](#super-code) | `16` | Domain skills for super-code |
+| [**Data-Ai**](#data-ai) | `14` | Domain skills for data-ai |
 | [**Science**](#science) | `14` | Domain skills for science |
 | [**Front-End**](#front-end) | `14` | Domain skills for front-end |
 | [**Framework**](#framework) | `13` | Domain skills for framework |
@@ -54,64 +55,79 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | [**Legal**](#legal) | `9` | Domain skills for legal |
 | [**Workflow-Bundle**](#workflow-bundle) | `9` | Domain skills for workflow-bundle |
 | [**Test-Automation**](#test-automation) | `9` | Domain skills for test-automation |
-| [**General**](#general) | `9` | Domain skills for general |
 | [**Agent-Squad**](#agent-squad) | `8` | Domain skills for agent-squad |
 | [**Operations**](#operations) | `8` | Domain skills for operations |
 | [**Reasoning-And-Analysis**](#reasoning-and-analysis) | `8` | Domain skills for reasoning-and-analysis |
 | [**Data-Science**](#data-science) | `8` | Domain skills for data-science |
-| [**Memory**](#memory) | `7` | Domain skills for memory |
+| [**Video**](#video) | `8` | Domain skills for video |
 | [**Developer-Tools**](#developer-tools) | `7` | Domain skills for developer-tools |
 | [**Mcp**](#mcp) | `7` | Domain skills for mcp |
+| [**Product**](#product) | `7` | Domain skills for product |
 | [**Browser-Automation**](#browser-automation) | `7` | Domain skills for browser-automation |
 | [**Document-Verification**](#document-verification) | `7` | Domain skills for document-verification |
-| [**Education**](#education) | `6` | Domain skills for education |
 | [**Creative**](#creative) | `6` | Domain skills for creative |
+| [**Performance**](#performance) | `6` | Domain skills for performance |
 | [**Development-And-Testing**](#development-and-testing) | `6` | Domain skills for development-and-testing |
+| [**Writing**](#writing) | `6` | Domain skills for writing |
 | [**Agentic**](#agentic) | `6` | Domain skills for agentic |
 | [**Database-Processing**](#database-processing) | `6` | Domain skills for database-processing |
 | [**Document-Processing**](#document-processing) | `6` | Domain skills for document-processing |
-| [**Video**](#video) | `6` | Domain skills for video |
 | [**Leiloeiro**](#leiloeiro) | `6` | Domain skills for leiloeiro |
 | [**Graphics-Processing**](#graphics-processing) | `5` | Domain skills for graphics-processing |
 | [**Voice-Agents**](#voice-agents) | `5` | Domain skills for voice-agents |
 | [**Agent-Persona**](#agent-persona) | `5` | Domain skills for agent-persona |
-| [**Writing**](#writing) | `5` | Domain skills for writing |
+| [**Ai**](#ai) | `5` | Domain skills for ai |
+| [**Ecommerce**](#ecommerce) | `5` | Domain skills for ecommerce |
+| [**Safety**](#safety) | `5` | Domain skills for safety |
 | [**Agent-Behavior**](#agent-behavior) | `5` | Domain skills for agent-behavior |
+| [**Education**](#education) | `5` | Domain skills for education |
 | [**Presentation-Processing**](#presentation-processing) | `5` | Domain skills for presentation-processing |
 | [**App-Builder**](#app-builder) | `4` | Domain skills for app-builder |
-| [**Product**](#product) | `4` | Domain skills for product |
 | [**Debugging**](#debugging) | `4` | Domain skills for debugging |
-| [**Ecommerce**](#ecommerce) | `4` | Domain skills for ecommerce |
 | [**Spreadsheet-Processing**](#spreadsheet-processing) | `4` | Domain skills for spreadsheet-processing |
 | [**Monopoly**](#monopoly) | `4` | Domain skills for monopoly |
 | [**Andruia**](#andruia) | `3` | Domain skills for andruia |
 | [**Agent-Tooling**](#agent-tooling) | `3` | Domain skills for agent-tooling |
 | [**Multimedia**](#multimedia) | `3` | Domain skills for multimedia |
 | [**Biomodels**](#biomodels) | `3` | Domain skills for biomodels |
+| [**Orchestration**](#orchestration) | `3` | Domain skills for orchestration |
 | [**Business-Strategy**](#business-strategy) | `3` | Domain skills for business-strategy |
 | [**Growth**](#growth) | `3` | Domain skills for growth |
 | [**Analysis**](#analysis) | `3` | Domain skills for analysis |
+| [**Qa**](#qa) | `3` | Domain skills for qa |
 | [**Agent-Evaluation**](#agent-evaluation) | `2` | Domain skills for agent-evaluation |
 | [**Reasoning**](#reasoning) | `2` | Domain skills for reasoning |
 | [**Documents-Presentations**](#documents-presentations) | `2` | Domain skills for documents-presentations |
+| [**Management**](#management) | `2` | Domain skills for management |
+| [**Browser**](#browser) | `2` | Domain skills for browser |
+| [**Documentation**](#documentation) | `2` | Domain skills for documentation |
 | [**Quality**](#quality) | `2` | Domain skills for quality |
 | [**Databases**](#databases) | `2` | Domain skills for databases |
 | [**Audio**](#audio) | `2` | Domain skills for audio |
+| [**Release**](#release) | `2` | Domain skills for release |
 | [**Knowledge-Management**](#knowledge-management) | `2` | Domain skills for knowledge-management |
 | [**Personal-Development**](#personal-development) | `2` | Domain skills for personal-development |
 | [**Skill-Authoring**](#skill-authoring) | `2` | Domain skills for skill-authoring |
+| [**Learning**](#learning) | `1` | Domain skills for learning |
+| [**Api**](#api) | `1` | Domain skills for api |
 | [**Observability**](#observability) | `1` | Domain skills for observability |
 | [**Tools**](#tools) | `1` | Domain skills for tools |
+| [**General**](#general) | `1` | Domain skills for general |
 | [**Ai-Testing**](#ai-testing) | `1` | Domain skills for ai-testing |
 | [**Ai-Research**](#ai-research) | `1` | Domain skills for ai-research |
 | [**Tool-Quality**](#tool-quality) | `1` | Domain skills for tool-quality |
 | [**Content-Writing**](#content-writing) | `1` | Domain skills for content-writing |
+| [**Evaluation**](#evaluation) | `1` | Domain skills for evaluation |
 | [**Coding**](#coding) | `1` | Domain skills for coding |
+| [**Image**](#image) | `1` | Domain skills for image |
+| [**Discovery**](#discovery) | `1` | Domain skills for discovery |
+| [**Tooling**](#tooling) | `1` | Domain skills for tooling |
 | [**Context-Optimization**](#context-optimization) | `1` | Domain skills for context-optimization |
 | [**Product-Management**](#product-management) | `1` | Domain skills for product-management |
+| [**Publishing**](#publishing) | `1` | Domain skills for publishing |
 | [**Pentest-Tools**](#pentest-tools) | `1` | Domain skills for pentest-tools |
-| [**Orchestration**](#orchestration) | `1` | Domain skills for orchestration |
 | [**Office-Productivity**](#office-productivity) | `1` | Domain skills for office-productivity |
+| [**Deployment**](#deployment) | `1` | Domain skills for deployment |
 | [**Prompt-Engineering**](#prompt-engineering) | `1` | Domain skills for prompt-engineering |
 | [**Ml-Ops**](#ml-ops) | `1` | Domain skills for ml-ops |
 | [**Security-Defensive**](#security-defensive) | `1` | Domain skills for security-defensive |
@@ -123,12 +139,11 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | [**Collaboration**](#collaboration) | `1` | Domain skills for collaboration |
 | [**Media-Processing**](#media-processing) | `1` | Domain skills for media-processing |
 | [**Core-Dev**](#core-dev) | `1` | Domain skills for core-dev |
-| [**Ai**](#ai) | `1` | Domain skills for ai |
 | [**Consulting**](#consulting) | `1` | Domain skills for consulting |
 
 ---
 
-## <a id="security"></a>📂 Security (270)
+## <a id="security"></a>📂 Security (271)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
@@ -177,6 +192,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`container-scanning`** | `SAFE` | Scan container images for vulnerabilities using Trivy, Grype, and cloud-native tools. | [container-scanning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/container-scanning/SKILL.md) |
 | **`container-security-hardening`** | `SAFE` | Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE scanning, SBOM/signing, seccomp/AppAr... | [container-security-hardening](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/container-security-hardening/SKILL.md) |
 | **`cred-omega`** | `CRITICAL` | CISO operacional enterprise para gestao total de credenciais e segredos. | [cred-omega](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cred-omega/SKILL.md) |
+| **`cso`** | `SAFE` | Security audit: supported static findings; qualified profiles add reproduction and repair candidates. (gstack) | [cso](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cso/SKILL.md) |
 | **`cyber-audit`** | `SAFE` | Run read-only exposure checks for security advisories and write a structured local audit report. | [cyber-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cyber-audit/SKILL.md) |
 | **`darkmoon-pentest`** | `OFFENSIVE` | Start, follow and triage authorized autonomous AI pentest runs on a self-hosted Darkmoon Pro instance through its MCP server. | [darkmoon-pentest](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/darkmoon-pentest/SKILL.md) |
 | **`dast-scanning`** | `OFFENSIVE` | Perform dynamic application security testing with OWASP ZAP, Burp Suite, and Nikto. | [dast-scanning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/dast-scanning/SKILL.md) |
@@ -407,7 +423,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="development"></a>📂 Development (222)
+## <a id="development"></a>📂 Development (221)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
@@ -473,7 +489,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`ecl-harness-engineer`** | `SAFE` | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent hando... | [ecl-harness-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ecl-harness-engineer/SKILL.md) |
 | **`effective-agent-skills`** | `SAFE` | Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes. | [effective-agent-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/effective-agent-skills/SKILL.md) |
 | **`electron-development`** | `SAFE` | Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, electron-builder ... | [electron-development](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/electron-development/SKILL.md) |
-| **`emulate`** | `SAFE` | Local drop-in API emulator for Vercel, GitHub, Google, Slack, Stripe, and Twilio webhooks and OAuth. | [emulate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/emulate/SKILL.md) |
 | **`environment-setup-guide`** | `CRITICAL` | Guide developers through setting up development environments with proper tools, dependencies, and configurations | [environment-setup-guide](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/environment-setup-guide/SKILL.md) |
 | **`error-debugging-error-analysis`** | `SAFE` | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and imp... | [error-debugging-error-analysis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/error-debugging-error-analysis/SKILL.md) |
 | **`error-debugging-error-trace`** | `SAFE` | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tr... | [error-debugging-error-trace](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/error-debugging-error-trace/SKILL.md) |
@@ -572,6 +587,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`native-data-fetching`** | `CRITICAL` | Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, c... | [native-data-fetching](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/native-data-fetching/SKILL.md) |
 | **`nerdzao-elite`** | `SAFE` | Senior Elite Software Engineer (15+) and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, and pixel-p... | [nerdzao-elite](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/nerdzao-elite/SKILL.md) |
 | **`nerdzao-elite-gemini-high`** | `SAFE` | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em qualidade máxima e ... | [nerdzao-elite-gemini-high](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/nerdzao-elite-gemini-high/SKILL.md) |
+| **`next-dev-loop`** | `SAFE` | Verify Next.js runtime behavior after editing code using Turbopack, Fast Refresh, and runtime assertion. | [next-dev-loop](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-dev-loop/SKILL.md) |
 | **`nx-workspace-patterns`** | `CRITICAL` | Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing build caching, or imple... | [nx-workspace-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/nx-workspace-patterns/SKILL.md) |
 | **`ontoly-software-graph`** | `CRITICAL` | Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and de... | [ontoly-software-graph](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ontoly-software-graph/SKILL.md) |
 | **`orca-replay`** | `CRITICAL` | Answers questions about a past agent run from its recording rather than from memory, and replays or forks that run. Use when asked why an... | [orca-replay](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/orca-replay/SKILL.md) |
@@ -589,7 +605,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`pydantic-models-py`** | `CRITICAL` | Create Pydantic models following the multi-model pattern for clean API contracts. | [pydantic-models-py](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pydantic-models-py/SKILL.md) |
 | **`python-development`** | `CRITICAL` | You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project ... | [python-development](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-development/SKILL.md) |
 | **`python-development-python-scaffold`** | `CRITICAL` | You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project ... | [python-development-python-scaffold](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-development-python-scaffold/SKILL.md) |
-| **`python-on-vercel`** | `SAFE` | Companion skill for the Python on Vercel course on Vercel Academy. Deploy FastAPI backend and Next.js frontend on a single domain. | [python-on-vercel](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-on-vercel/SKILL.md) |
 | **`python-packaging`** | `SAFE` | Comprehensive guide to creating, structuring, and distributing Python packages using modern packaging tools, pyproject.toml, and publishi... | [python-packaging](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-packaging/SKILL.md) |
 | **`python-patterns`** | `CRITICAL` | Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, ... | [python-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-patterns/SKILL.md) |
 | **`python-performance-optimization`** | `SAFE` | Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, o... | [python-performance-optimization](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-performance-optimization/SKILL.md) |
@@ -825,7 +840,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="devops"></a>📂 Devops (167)
+## <a id="devops"></a>📂 Devops (168)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
@@ -858,6 +873,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`block-storage`** | `CRITICAL` | Manage block storage volumes and LVM. Configure cloud block storage and local disks. Use when managing disk storage. | [block-storage](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/block-storage/SKILL.md) |
 | **`blue-green-deploy`** | `CRITICAL` | Configure zero-downtime deployment strategies including blue-green, canary, and rolling deployments. | [blue-green-deploy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/blue-green-deploy/SKILL.md) |
 | **`brendangregg-use-tsa`** | `SAFE` | Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus evidence-backed RCA and pos... | [brendangregg-use-tsa](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brendangregg-use-tsa/SKILL.md) |
+| **`canary`** | `SAFE` | Post-deploy canary monitoring. (gstack) | [canary](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/canary/SKILL.md) |
 | **`cdn-setup`** | `CRITICAL` | Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and Fastly. Use when optimizing global content delivery. | [cdn-setup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cdn-setup/SKILL.md) |
 | **`ci-cd-and-automation`** | `CRITICAL` | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality ga... | [ci-cd-and-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ci-cd-and-automation/SKILL.md) |
 | **`circleci`** | `CRITICAL` | Configure CircleCI workflows and orbs for continuous integration and deployment. | [circleci](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/circleci/SKILL.md) |
@@ -1746,7 +1762,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="uncategorized"></a>📂 Uncategorized (55)
+## <a id="uncategorized"></a>📂 Uncategorized (58)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
@@ -1767,6 +1783,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`cloudflare-one-migrations`** | `SAFE` | Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout. | [cloudflare-one-migrations](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cloudflare-one-migrations/SKILL.md) |
 | **`configure-ecc`** | `SAFE` | Run the conversational ECC setup wizard to inventory, configure, preview, and verify ECC installation scopes and hook modes across suppor... | [configure-ecc](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/configure-ecc/SKILL.md) |
 | **`crafting-effective-readmes`** | `SAFE` | Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and p... | [crafting-effective-readmes](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/crafting-effective-readmes/SKILL.md) |
+| **`devsecops-master`** | `SAFE` | Master-grade DevSecOps and SecSDLC orchestrator integrating NIST SSDF, OWASP SAMM, SLSA L1-L3, threat modeling, CI/CD quality gates, and ... | [devsecops-master](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/devsecops-master/SKILL.md) |
 | **`diagnosing-superpowers`** | `SAFE` | Diagnose failed agent sessions to identify root causes for repeated work, ignored plans, performance regressions, high token costs, or un... | [diagnosing-superpowers](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diagnosing-superpowers/SKILL.md) |
 | **`diagram-design`** | `SAFE` | Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, timeline, swimlane,... | [diagram-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diagram-design/SKILL.md) |
 | **`difyctl`** | `SAFE` | Base skill for the difyctl CLI: find any command or Dify operation through help and run it as a command. Use when the task involves difyc... | [difyctl](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/difyctl/SKILL.md) |
@@ -1801,7 +1818,9 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`sandbox-stable`** | `SAFE` | Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrat... | [sandbox-stable](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/sandbox-stable/SKILL.md) |
 | **`think`** | `SAFE` | Apply the Fable-derived 10-stage OBSERVE, OBSERVE, LISTEN, THINK, CONNECT, CONNECT, FEEL, ACCEPT, CREATE, GROW loop to consequential or a... | [think](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/think/SKILL.md) |
 | **`tool-first-gate`** | `SAFE` | Mandatory pre-execution gate for mechanical tasks (file conversions, media transcoding, data restructuring, OCR, archiving). Discovers th... | [tool-first-gate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tool-first-gate/SKILL.md) |
+| **`trends`** | `UNKNOWN` | Real-time Google Trends and social media trending topic discovery across Google Search, X/Twitter, and viral platforms with zero API key ... | [trends](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/trends/SKILL.md) |
 | **`twitter-algorithm-optimizer`** | `SAFE` | Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit user tweets to improve eng... | [twitter-algorithm-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/twitter-algorithm-optimizer/SKILL.md) |
+| **`virality-architect`** | `UNKNOWN` | Master skill for behavioral psychology, algorithmic retention engineering, and adversarial virality architecture across short-form (Short... | [virality-architect](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/virality-architect/SKILL.md) |
 | **`web-perf`** | `SAFE` | Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores. | [web-perf](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web-perf/SKILL.md) |
 | **`workers-best-practices`** | `SAFE` | Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers. | [workers-best-practices](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/workers-best-practices/SKILL.md) |
 | **`wrangler`** | `SAFE` | Run or troubleshoot Wrangler CLI commands and configure Worker projects for local development, Previews, deployment, and Cloudflare resou... | [wrangler](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wrangler/SKILL.md) |
@@ -1869,6 +1888,64 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="testing"></a>📂 Testing (49)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`ab-testing`** | `CRITICAL` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. | [ab-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ab-testing/SKILL.md) |
+| **`agent-qa-authoring`** | `CRITICAL` | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts. | [agent-qa-authoring](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-qa-authoring/SKILL.md) |
+| **`agent-qa-debug-fix`** | `CRITICAL` | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure... | [agent-qa-debug-fix](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-qa-debug-fix/SKILL.md) |
+| **`agent-qa-result-triage`** | `SAFE` | Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps. | [agent-qa-result-triage](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-qa-result-triage/SKILL.md) |
+| **`android-ui-journey-testing`** | `CRITICAL` | XML-specified Android UI journey testing, interactive step execution, assertion verification, and JSON outcome reporting. | [android-ui-journey-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-ui-journey-testing/SKILL.md) |
+| **`assay`** | `SAFE` | Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every control, and reports where the page ... | [assay](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/assay/SKILL.md) |
+| **`bats-testing-patterns`** | `CRITICAL` | Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipel... | [bats-testing-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/bats-testing-patterns/SKILL.md) |
+| **`brooks-test`** | `SAFE` | Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow... | [brooks-test](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brooks-test/SKILL.md) |
+| **`browser-testing-with-devtools`** | `CRITICAL` | Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, accessibility, and perform... | [browser-testing-with-devtools](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/browser-testing-with-devtools/SKILL.md) |
+| **`cucumber-skill`** | `CRITICAL` | Generates Cucumber BDD tests with Gherkin feature files and step definitions in Java, JavaScript, or Ruby. Use when user mentions "Cucumb... | [cucumber-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cucumber-skill/SKILL.md) |
+| **`cypress-skill`** | `CRITICAL` | Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports local execution and TestMu AI cloud. Use... | [cypress-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cypress-skill/SKILL.md) |
+| **`electron-drive-skill`** | `CRITICAL` | Launch the project's Electron app on a scratch profile and drive it: click, type, screenshot, run renderer or main-process code, read log... | [electron-drive-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/electron-drive-skill/SKILL.md) |
+| **`emulate`** | `SAFE` | Local drop-in API emulator for Vercel, GitHub, Google, Slack, Stripe, and Twilio webhooks and OAuth. | [emulate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/emulate/SKILL.md) |
+| **`huggingface-community-evals`** | `UNKNOWN` | Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal. | [huggingface-community-evals](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/huggingface-community-evals/SKILL.md) |
+| **`hyperexecute-skill`** | `CRITICAL` | Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test execution: analyze projects, create YAML, validate locally, run CLI ... | [hyperexecute-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/hyperexecute-skill/SKILL.md) |
+| **`junit-5-skill`** | `CRITICAL` | Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecycle hooks, mocking w... | [junit-5-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/junit-5-skill/SKILL.md) |
+| **`k6-load-testing`** | `SAFE` | Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyze results, and integ... | [k6-load-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/k6-load-testing/SKILL.md) |
+| **`lambdatest-agent-skills`** | `SAFE` | Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and cloud testing in 15+ languages. | [lambdatest-agent-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lambdatest-agent-skills/SKILL.md) |
+| **`mailtrap-testing-with-sandbox`** | `SAFE` | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | [mailtrap-testing-with-sandbox](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mailtrap-testing-with-sandbox/SKILL.md) |
+| **`mock-hunter`** | `CRITICAL` | Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated met... | [mock-hunter](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mock-hunter/SKILL.md) |
+| **`network-101`** | `OFFENSIVE` | Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable hands-on practice wi... | [network-101](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/network-101/SKILL.md) |
+| **`oneroster-csv-validator`** | `SAFE` | Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key referen... | [oneroster-csv-validator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/oneroster-csv-validator/SKILL.md) |
+| **`postman-newman-automation`** | `CRITICAL` | Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation for running Postman collections in CI/C... | [postman-newman-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/postman-newman-automation/SKILL.md) |
+| **`pypict-skill`** | `SAFE` | Pairwise test generation | [pypict-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pypict-skill/SKILL.md) |
+| **`pytest-skill`** | `CRITICAL` | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user ment... | [pytest-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pytest-skill/SKILL.md) |
+| **`qa-master`** | `SAFE` | Master QA orchestrator for automated & manual testing, test pyramid execution, flaky test quarantine, exploratory charters, and CI/CD qua... | [qa-master](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/qa-master/SKILL.md) |
+| **`robot-framework-skill`** | `CRITICAL` | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use... | [robot-framework-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/robot-framework-skill/SKILL.md) |
+| **`score-eval`** | `UNKNOWN` | Imported skill `score-eval` from upstream source. | [score-eval](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/score-eval/SKILL.md) |
+| **`screen-reader-testing`** | `SAFE` | Practical guide to testing web applications with screen readers for comprehensive accessibility validation. | [screen-reader-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/screen-reader-testing/SKILL.md) |
+| **`smartui-skill`** | `CRITICAL` | Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Pla... | [smartui-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/smartui-skill/SKILL.md) |
+| **`supercov`** | `CRITICAL` | Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then write small, focused tests for the code... | [supercov](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/supercov/SKILL.md) |
+| **`tdd-orchestrator`** | `CRITICAL` | Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven d... | [tdd-orchestrator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-orchestrator/SKILL.md) |
+| **`tdd-workflow`** | `CRITICAL` | Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle. | [tdd-workflow](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflow/SKILL.md) |
+| **`tdd-workflows`** | `NONE` | Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle) | [tdd-workflows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows/SKILL.md) |
+| **`tdd-workflows-tdd-cycle`** | `CRITICAL` | Use when working with tdd workflows tdd cycle | [tdd-workflows-tdd-cycle](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-cycle/SKILL.md) |
+| **`tdd-workflows-tdd-green`** | `CRITICAL` | Implement the minimal code needed to make failing tests pass in the TDD green phase. | [tdd-workflows-tdd-green](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-green/SKILL.md) |
+| **`tdd-workflows-tdd-red`** | `CRITICAL` | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | [tdd-workflows-tdd-red](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-red/SKILL.md) |
+| **`tdd-workflows-tdd-refactor`** | `CRITICAL` | Use when working with tdd workflows tdd refactor | [tdd-workflows-tdd-refactor](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-refactor/SKILL.md) |
+| **`temporal-python-testing`** | `CRITICAL` | Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific testing scenarios. | [temporal-python-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/temporal-python-testing/SKILL.md) |
+| **`test-driven-development`** | `CRITICAL` | Use a failing behavioral test to guide a feature or bug fix, then implement and refactor with relevant regression checks. | [test-driven-development](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-driven-development/SKILL.md) |
+| **`test-framework-migration-skill`** | `CRITICAL` | Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress. | [test-framework-migration-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-framework-migration-skill/SKILL.md) |
+| **`test-guard`** | `CRITICAL` | Review generated or changed test code against universal testing rules before it ships or is presented for approval. | [test-guard](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-guard/SKILL.md) |
+| **`testdriver-e2e-testing`** | `SAFE` | Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, finds bugs, and builds r... | [testdriver-e2e-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/testdriver-e2e-testing/SKILL.md) |
+| **`testing-patterns`** | `CRITICAL` | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or ... | [testing-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/testing-patterns/SKILL.md) |
+| **`testng-skill`** | `CRITICAL` | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user men... | [testng-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/testng-skill/SKILL.md) |
+| **`unit-testing-test-generate`** | `CRITICAL` | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. | [unit-testing-test-generate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unit-testing-test-generate/SKILL.md) |
+| **`vitest-skill`** | `CRITICAL` | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user menti... | [vitest-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vitest-skill/SKILL.md) |
+| **`wjttc-builder`** | `CRITICAL` | PLAN and GENERATE WJTTC (Championship-Grade) test suites for any project. Analyzes the codebase, classifies components across the WJTTC f... | [wjttc-builder](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wjttc-builder/SKILL.md) |
+| **`wjttc-tester`** | `CRITICAL` | F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC repo... | [wjttc-tester](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wjttc-tester/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="backend"></a>📂 Backend (49)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -1927,6 +2004,63 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="design"></a>📂 Design (48)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`3d-web-experience`** | `CRITICAL` | Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product con... | [3d-web-experience](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/3d-web-experience/SKILL.md) |
+| **`accessibility-compliance-accessibility-audit`** | `SAFE` | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibility. Conduct audits... | [accessibility-compliance-accessibility-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/accessibility-compliance-accessibility-audit/SKILL.md) |
+| **`accesslint-diff`** | `SAFE` | Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch ... | [accesslint-diff](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/accesslint-diff/SKILL.md) |
+| **`accesslint-scan`** | `SAFE` | Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without edi... | [accesslint-scan](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/accesslint-scan/SKILL.md) |
+| **`agent-reels`** | `CRITICAL` | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owne... | [agent-reels](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-reels/SKILL.md) |
+| **`antigravity-design-expert`** | `SAFE` | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and ... | [antigravity-design-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/antigravity-design-expert/SKILL.md) |
+| **`baseline-ui`** | `CRITICAL` | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or ... | [baseline-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/baseline-ui/SKILL.md) |
+| **`canva-automation`** | `CRITICAL` | Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search tools first for current... | [canva-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/canva-automation/SKILL.md) |
+| **`design-consultation`** | `SAFE` | Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color,... | [design-consultation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-consultation/SKILL.md) |
+| **`design-html`** | `SAFE` | Design finalization: generates production-quality Pretext-native HTML/CSS. (gstack) | [design-html](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-html/SKILL.md) |
+| **`design-md`** | `SAFE` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | [design-md](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-md/SKILL.md) |
+| **`design-orchestration`** | `NONE` | Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in the correct order. | [design-orchestration](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-orchestration/SKILL.md) |
+| **`design-philosophy`** | `NONE` | Visual philosophy and art-direction for frontend. Use when creating high-concept work, campaigns, or when the user asks for a visual phil... | [design-philosophy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-philosophy/SKILL.md) |
+| **`design-review`** | `SAFE` | Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes t... | [design-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-review/SKILL.md) |
+| **`design-shotgun`** | `SAFE` | Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. (gstack) | [design-shotgun](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-shotgun/SKILL.md) |
+| **`design-spatial`** | `CRITICAL` | Design — spatial composition | [design-spatial](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-spatial/SKILL.md) |
+| **`design-spells`** | `SAFE` | Curated micro-interactions and design details that add "magic" and personality to websites and apps. | [design-spells](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-spells/SKILL.md) |
+| **`design-thinking`** | `CRITICAL` | Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cros... | [design-thinking](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-thinking/SKILL.md) |
+| **`deterministic-design`** | `SAFE` | Render the UI and prove it's balanced + usable: a deterministic layout audit (centroid / optical-center / pixel-oracle balance via explic... | [deterministic-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deterministic-design/SKILL.md) |
+| **`diagram`** | `SAFE` | Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidr... | [diagram](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diagram/SKILL.md) |
+| **`diagram-generator`** | `SAFE` | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swi... | [diagram-generator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diagram-generator/SKILL.md) |
+| **`favicon`** | `CRITICAL` | Generate favicons from a source image | [favicon](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/favicon/SKILL.md) |
+| **`figma-automation`** | `SAFE` | Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current ... | [figma-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/figma-automation/SKILL.md) |
+| **`free-design-resources`** | `SAFE` | Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, lock-in risk, free ti... | [free-design-resources](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/free-design-resources/SKILL.md) |
+| **`lookdev`** | `SAFE` | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or ... | [lookdev](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lookdev/SKILL.md) |
+| **`lookdev-auto`** | `SAFE` | Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled variants into one artifact, as... | [lookdev-auto](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lookdev-auto/SKILL.md) |
+| **`loss-aversion-designer`** | `SAFE` | One sentence - what this skill does and when to invoke it | [loss-aversion-designer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/loss-aversion-designer/SKILL.md) |
+| **`plan-design-review`** | `SAFE` | Designer's eye plan review — interactive, like CEO and Eng review. (gstack) | [plan-design-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/plan-design-review/SKILL.md) |
+| **`rayden-use`** | `SAFE` | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement | [rayden-use](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/rayden-use/SKILL.md) |
+| **`stitch-ui-design`** | `SAFE` | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create pr... | [stitch-ui-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stitch-ui-design/SKILL.md) |
+| **`theme-factory`** | `CRITICAL` | This skill provides a curated collection of professional font and color themes themes, each with carefully selected color palettes and fo... | [theme-factory](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/theme-factory/SKILL.md) |
+| **`ui-page`** | `CRITICAL` | Scaffold a new mobile page/screen using the StyleSeed layout patterns | [ui-page](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-page/SKILL.md) |
+| **`ui-pattern`** | `CRITICAL` | Generate a composed UI pattern (card layout, list, form section, grid, etc.) using design system primitives | [ui-pattern](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-pattern/SKILL.md) |
+| **`ui-score`** | `CRITICAL` | Score a UI file's design quality 0-100 against StyleSeed's design language — per-category breakdown, the worst offenders, and a prioritiz... | [ui-score](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-score/SKILL.md) |
+| **`ui-setup`** | `CRITICAL` | Interactive setup wizard — guides you step-by-step to configure the design system for your project | [ui-setup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-setup/SKILL.md) |
+| **`ui-skills-root`** | `CRITICAL` | Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI. | [ui-skills-root](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-skills-root/SKILL.md) |
+| **`ui-tokens`** | `CRITICAL` | View, add, or modify design tokens in the StyleSeed design system | [ui-tokens](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-tokens/SKILL.md) |
+| **`ui-visual-validator`** | `SAFE` | Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. | [ui-visual-validator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-visual-validator/SKILL.md) |
+| **`ux-audit`** | `SAFE` | Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices | [ux-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-audit/SKILL.md) |
+| **`ux-copy`** | `CRITICAL` | Generate UX microcopy (button labels, error messages, empty states, toasts) following a casual-but-polite voice and tone | [ux-copy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-copy/SKILL.md) |
+| **`ux-flow`** | `CRITICAL` | Design user flows and navigation structure following proven UX patterns | [ux-flow](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-flow/SKILL.md) |
+| **`ux-persuasion-engineer`** | `SAFE` | One sentence - what this skill does and when to invoke it | [ux-persuasion-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-persuasion-engineer/SKILL.md) |
+| **`uxui-principles`** | `SAFE` | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. | [uxui-principles](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/uxui-principles/SKILL.md) |
+| **`visual-emotion-engineer`** | `SAFE` | One sentence - what this skill does and when to invoke it | [visual-emotion-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/visual-emotion-engineer/SKILL.md) |
+| **`vizcom`** | `SAFE` | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. | [vizcom](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vizcom/SKILL.md) |
+| **`wcag-audit-patterns`** | `SAFE` | Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies. | [wcag-audit-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wcag-audit-patterns/SKILL.md) |
+| **`web-design-guidelines`** | `SAFE` | Review files for compliance with Web Interface Guidelines. | [web-design-guidelines](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web-design-guidelines/SKILL.md) |
+| **`webflow-automation`** | `CRITICAL` | Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce orders via Rube MCP (Composio). Always s... | [webflow-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/webflow-automation/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="design-it"></a>📂 Design-It (48)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -1979,62 +2113,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`vibrant-maximalism`** | `SAFE` | Web and App implementation guide for Vibrant Maximalism. Trigger when user wants rich colors, dense layouts, extreme sensory input, and "... | [vibrant-maximalism](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-it/vibrant-maximalism/SKILL.md) |
 | **`widget-based-design`** | `SAFE` | Web and App implementation guide for Widget-Based Design. Trigger when user wants modular blocks, iOS Home Screen aesthetics, and customi... | [widget-based-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-it/widget-based-design/SKILL.md) |
 | **`y2k-design`** | `SAFE` | Web and App implementation guide for Y2K Design. Trigger when user wants chrome effects, futuristic 2000s look, blob shapes, and tech opt... | [y2k-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-it/y2k-design/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="testing"></a>📂 Testing (47)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`ab-testing`** | `CRITICAL` | When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. | [ab-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ab-testing/SKILL.md) |
-| **`agent-qa-authoring`** | `CRITICAL` | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts. | [agent-qa-authoring](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-qa-authoring/SKILL.md) |
-| **`agent-qa-debug-fix`** | `CRITICAL` | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure... | [agent-qa-debug-fix](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-qa-debug-fix/SKILL.md) |
-| **`agent-qa-result-triage`** | `SAFE` | Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps. | [agent-qa-result-triage](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-qa-result-triage/SKILL.md) |
-| **`android-ui-journey-testing`** | `CRITICAL` | XML-specified Android UI journey testing, interactive step execution, assertion verification, and JSON outcome reporting. | [android-ui-journey-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-ui-journey-testing/SKILL.md) |
-| **`assay`** | `SAFE` | Run assay on a web page you just wrote or changed. It opens the page in a real browser, drives every control, and reports where the page ... | [assay](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/assay/SKILL.md) |
-| **`bats-testing-patterns`** | `CRITICAL` | Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipel... | [bats-testing-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/bats-testing-patterns/SKILL.md) |
-| **`brooks-test`** | `SAFE` | Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow... | [brooks-test](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brooks-test/SKILL.md) |
-| **`browser-testing-with-devtools`** | `CRITICAL` | Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, accessibility, and perform... | [browser-testing-with-devtools](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/browser-testing-with-devtools/SKILL.md) |
-| **`cucumber-skill`** | `CRITICAL` | Generates Cucumber BDD tests with Gherkin feature files and step definitions in Java, JavaScript, or Ruby. Use when user mentions "Cucumb... | [cucumber-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cucumber-skill/SKILL.md) |
-| **`cypress-skill`** | `CRITICAL` | Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports local execution and TestMu AI cloud. Use... | [cypress-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cypress-skill/SKILL.md) |
-| **`electron-drive-skill`** | `CRITICAL` | Launch the project's Electron app on a scratch profile and drive it: click, type, screenshot, run renderer or main-process code, read log... | [electron-drive-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/electron-drive-skill/SKILL.md) |
-| **`huggingface-community-evals`** | `UNKNOWN` | Curated upstream guidance for Huggingface Community Evals; use when the workflow matches the user goal. | [huggingface-community-evals](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/huggingface-community-evals/SKILL.md) |
-| **`hyperexecute-skill`** | `CRITICAL` | Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test execution: analyze projects, create YAML, validate locally, run CLI ... | [hyperexecute-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/hyperexecute-skill/SKILL.md) |
-| **`junit-5-skill`** | `CRITICAL` | Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecycle hooks, mocking w... | [junit-5-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/junit-5-skill/SKILL.md) |
-| **`k6-load-testing`** | `SAFE` | Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyze results, and integ... | [k6-load-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/k6-load-testing/SKILL.md) |
-| **`lambdatest-agent-skills`** | `SAFE` | Production-grade test automation skills for 46 frameworks across E2E, unit, mobile, BDD, visual, and cloud testing in 15+ languages. | [lambdatest-agent-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lambdatest-agent-skills/SKILL.md) |
-| **`mailtrap-testing-with-sandbox`** | `SAFE` | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | [mailtrap-testing-with-sandbox](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mailtrap-testing-with-sandbox/SKILL.md) |
-| **`mock-hunter`** | `CRITICAL` | Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated met... | [mock-hunter](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mock-hunter/SKILL.md) |
-| **`network-101`** | `OFFENSIVE` | Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable hands-on practice wi... | [network-101](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/network-101/SKILL.md) |
-| **`oneroster-csv-validator`** | `SAFE` | Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key referen... | [oneroster-csv-validator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/oneroster-csv-validator/SKILL.md) |
-| **`postman-newman-automation`** | `CRITICAL` | Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation for running Postman collections in CI/C... | [postman-newman-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/postman-newman-automation/SKILL.md) |
-| **`pypict-skill`** | `SAFE` | Pairwise test generation | [pypict-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pypict-skill/SKILL.md) |
-| **`pytest-skill`** | `CRITICAL` | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user ment... | [pytest-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pytest-skill/SKILL.md) |
-| **`robot-framework-skill`** | `CRITICAL` | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use... | [robot-framework-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/robot-framework-skill/SKILL.md) |
-| **`score-eval`** | `UNKNOWN` | Imported skill `score-eval` from upstream source. | [score-eval](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/score-eval/SKILL.md) |
-| **`screen-reader-testing`** | `SAFE` | Practical guide to testing web applications with screen readers for comprehensive accessibility validation. | [screen-reader-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/screen-reader-testing/SKILL.md) |
-| **`smartui-skill`** | `CRITICAL` | Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Pla... | [smartui-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/smartui-skill/SKILL.md) |
-| **`supercov`** | `CRITICAL` | Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then write small, focused tests for the code... | [supercov](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/supercov/SKILL.md) |
-| **`tdd-orchestrator`** | `CRITICAL` | Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven d... | [tdd-orchestrator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-orchestrator/SKILL.md) |
-| **`tdd-workflow`** | `CRITICAL` | Test-Driven Development workflow principles. RED-GREEN-REFACTOR cycle. | [tdd-workflow](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflow/SKILL.md) |
-| **`tdd-workflows`** | `NONE` | Use when working with tdd workflows tdd cycle (Alias for tdd-workflows-tdd-cycle) | [tdd-workflows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows/SKILL.md) |
-| **`tdd-workflows-tdd-cycle`** | `CRITICAL` | Use when working with tdd workflows tdd cycle | [tdd-workflows-tdd-cycle](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-cycle/SKILL.md) |
-| **`tdd-workflows-tdd-green`** | `CRITICAL` | Implement the minimal code needed to make failing tests pass in the TDD green phase. | [tdd-workflows-tdd-green](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-green/SKILL.md) |
-| **`tdd-workflows-tdd-red`** | `CRITICAL` | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | [tdd-workflows-tdd-red](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-red/SKILL.md) |
-| **`tdd-workflows-tdd-refactor`** | `CRITICAL` | Use when working with tdd workflows tdd refactor | [tdd-workflows-tdd-refactor](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tdd-workflows-tdd-refactor/SKILL.md) |
-| **`temporal-python-testing`** | `CRITICAL` | Comprehensive testing approaches for Temporal workflows using pytest, progressive disclosure resources for specific testing scenarios. | [temporal-python-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/temporal-python-testing/SKILL.md) |
-| **`test-driven-development`** | `CRITICAL` | Use a failing behavioral test to guide a feature or bug fix, then implement and refactor with relevant regression checks. | [test-driven-development](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-driven-development/SKILL.md) |
-| **`test-framework-migration-skill`** | `CRITICAL` | Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress. | [test-framework-migration-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-framework-migration-skill/SKILL.md) |
-| **`test-guard`** | `CRITICAL` | Review generated or changed test code against universal testing rules before it ships or is presented for approval. | [test-guard](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-guard/SKILL.md) |
-| **`testdriver-e2e-testing`** | `SAFE` | Build E2E tests with TestDriver.ai, the AI code reviewer that runs every pull request in a real desktop sandbox, finds bugs, and builds r... | [testdriver-e2e-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/testdriver-e2e-testing/SKILL.md) |
-| **`testing-patterns`** | `CRITICAL` | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or ... | [testing-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/testing-patterns/SKILL.md) |
-| **`testng-skill`** | `CRITICAL` | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user men... | [testng-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/testng-skill/SKILL.md) |
-| **`unit-testing-test-generate`** | `CRITICAL` | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. | [unit-testing-test-generate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unit-testing-test-generate/SKILL.md) |
-| **`vitest-skill`** | `CRITICAL` | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user menti... | [vitest-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vitest-skill/SKILL.md) |
-| **`wjttc-builder`** | `CRITICAL` | PLAN and GENERATE WJTTC (Championship-Grade) test suites for any project. Analyzes the codebase, classifies components across the WJTTC f... | [wjttc-builder](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wjttc-builder/SKILL.md) |
-| **`wjttc-tester`** | `CRITICAL` | F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC repo... | [wjttc-tester](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wjttc-tester/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -2149,6 +2227,58 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="mobile"></a>📂 Mobile (43)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`add-app-clip`** | `CRITICAL` | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app ban... | [add-app-clip](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/add-app-clip/SKILL.md) |
+| **`android-dev`** | `SAFE` | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. | [android-dev](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-dev/SKILL.md) |
+| **`android-jetpack-compose-expert`** | `SAFE` | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material De... | [android-jetpack-compose-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-jetpack-compose-expert/SKILL.md) |
+| **`appium-skill`** | `CRITICAL` | Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Supports real device and ... | [appium-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/appium-skill/SKILL.md) |
+| **`building-native-ui`** | `CRITICAL` | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, ... | [building-native-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/building-native-ui/SKILL.md) |
+| **`earllm-build`** | `SAFE` | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pip... | [earllm-build](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/earllm-build/SKILL.md) |
+| **`eas-app-stores`** | `UNKNOWN` | Curated upstream guidance for Eas App Stores; use when the workflow matches the user goal. | [eas-app-stores](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-app-stores/SKILL.md) |
+| **`eas-simulator`** | `UNKNOWN` | Curated upstream guidance for Eas Simulator; use when the workflow matches the user goal. | [eas-simulator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-simulator/SKILL.md) |
+| **`eas-update-insights`** | `CRITICAL` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded... | [eas-update-insights](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-update-insights/SKILL.md) |
+| **`eas-workflows`** | `UNKNOWN` | Curated upstream guidance for Eas Workflows; use when the workflow matches the user goal. | [eas-workflows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-workflows/SKILL.md) |
+| **`expo-animation`** | `UNKNOWN` | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. | [expo-animation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-animation/SKILL.md) |
+| **`expo-api-routes`** | `CRITICAL` | Guidelines for creating API routes in Expo Router with EAS Hosting | [expo-api-routes](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-api-routes/SKILL.md) |
+| **`expo-brownfield`** | `CRITICAL` | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native... | [expo-brownfield](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-brownfield/SKILL.md) |
+| **`expo-cicd-workflows`** | `CRITICAL` | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Ex... | [expo-cicd-workflows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-cicd-workflows/SKILL.md) |
+| **`expo-deployment`** | `CRITICAL` | Deploy Expo apps with EAS: build and submit iOS and Android releases, configure build and submit profiles, manage versions and store meta... | [expo-deployment](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-deployment/SKILL.md) |
+| **`expo-dev-client`** | `CRITICAL` | Build Expo app for development | [expo-dev-client](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-dev-client/SKILL.md) |
+| **`expo-examples`** | `CRITICAL` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated... | [expo-examples](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-examples/SKILL.md) |
+| **`expo-module`** | `CRITICAL` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module defini... | [expo-module](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-module/SKILL.md) |
+| **`expo-observe`** | `CRITICAL` | Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route metrics, CLI summaries, traces, logs, ... | [expo-observe](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-observe/SKILL.md) |
+| **`expo-tailwind-setup`** | `CRITICAL` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling | [expo-tailwind-setup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-tailwind-setup/SKILL.md) |
+| **`expo-ui`** | `CRITICAL` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Nat... | [expo-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-ui/SKILL.md) |
+| **`expo-ui-jetpack-compose`** | `CRITICAL` | expo-ui-jetpack-compose | [expo-ui-jetpack-compose](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-ui-jetpack-compose/SKILL.md) |
+| **`expo-ui-swift-ui`** | `CRITICAL` | expo-ui-swift-ui | [expo-ui-swift-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-ui-swift-ui/SKILL.md) |
+| **`flutter-expert`** | `SAFE` | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. | [flutter-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/flutter-expert/SKILL.md) |
+| **`ios-clean`** | `SAFE` | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. (gstack) | [ios-clean](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-clean/SKILL.md) |
+| **`ios-debugger-agent`** | `SAFE` | Debug the current iOS project on a booted simulator with XcodeBuildMCP. | [ios-debugger-agent](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-debugger-agent/SKILL.md) |
+| **`ios-design-review`** | `SAFE` | Visual design audit for iOS apps on real hardware. (gstack) | [ios-design-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-design-review/SKILL.md) |
+| **`ios-developer`** | `CRITICAL` | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store opti... | [ios-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-developer/SKILL.md) |
+| **`ios-fix`** | `SAFE` | Autonomous iOS bug fixer. (gstack) | [ios-fix](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-fix/SKILL.md) |
+| **`ios-qa`** | `SAFE` | Live-device iOS QA for SwiftUI apps. (gstack) | [ios-qa](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-qa/SKILL.md) |
+| **`ios-sync`** | `SAFE` | Regenerate the iOS debug bridge against the latest upstream gstack templates. (gstack) | [ios-sync](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-sync/SKILL.md) |
+| **`mobile-design`** | `CRITICAL` | (Mobile-First · Touch-First · Platform-Respectful) | [mobile-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-design/SKILL.md) |
+| **`mobile-developer`** | `CRITICAL` | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integr... | [mobile-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-developer/SKILL.md) |
+| **`mobile-reverse`** | `OFFENSIVE` | Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentation (Frida/Objection),... | [mobile-reverse](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-reverse/SKILL.md) |
+| **`mobile-security-coder`** | `CRITICAL` | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. | [mobile-security-coder](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-security-coder/SKILL.md) |
+| **`swiftui-expert-skill`** | `CRITICAL` | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localizat... | [swiftui-expert-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-expert-skill/SKILL.md) |
+| **`swiftui-liquid-glass`** | `SAFE` | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. | [swiftui-liquid-glass](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-liquid-glass/SKILL.md) |
+| **`swiftui-performance-audit`** | `SAFE` | Audit SwiftUI performance issues from code review and profiling evidence. | [swiftui-performance-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-performance-audit/SKILL.md) |
+| **`swiftui-ui-patterns`** | `SAFE` | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. | [swiftui-ui-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-ui-patterns/SKILL.md) |
+| **`swiftui-view-refactor`** | `SAFE` | Refactor SwiftUI views into smaller components with stable, explicit data flow. | [swiftui-view-refactor](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-view-refactor/SKILL.md) |
+| **`update-swiftui-apis`** | `CRITICAL` | Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements. | [update-swiftui-apis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/update-swiftui-apis/SKILL.md) |
+| **`upgrading-expo`** | `CRITICAL` | Guidelines for upgrading Expo SDK versions and fixing dependency issues | [upgrading-expo](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/upgrading-expo/SKILL.md) |
+| **`use-dom`** | `CRITICAL` | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. | [use-dom](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/use-dom/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="api-integration"></a>📂 Api-Integration (42)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -2195,57 +2325,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`whatsapp-automation`** | `CRITICAL` | Automate WhatsApp Business tasks via Rube MCP (Composio): send messages, manage templates, upload media, and handle contacts. Always sear... | [whatsapp-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/whatsapp-automation/SKILL.md) |
 | **`youtube-full`** | `SAFE` | Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI — no yt-dlp, no Google API key, works ... | [youtube-full](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/youtube-full/SKILL.md) |
 | **`youtube-transcript-skills`** | `SAFE` | Fetch YouTube video transcripts, search videos/channels, browse channels, and extract playlists via the getyoutubetranscript.com API - fr... | [youtube-transcript-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/youtube-transcript-skills/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="design"></a>📂 Design (42)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`3d-web-experience`** | `CRITICAL` | Expert in building 3D experiences for the web - Three.js, React Three Fiber, Spline, WebGL, and interactive 3D scenes. Covers product con... | [3d-web-experience](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/3d-web-experience/SKILL.md) |
-| **`accessibility-compliance-accessibility-audit`** | `SAFE` | You are an accessibility expert specializing in WCAG compliance, inclusive design, and assistive technology compatibility. Conduct audits... | [accessibility-compliance-accessibility-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/accessibility-compliance-accessibility-audit/SKILL.md) |
-| **`accesslint-diff`** | `SAFE` | Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch ... | [accesslint-diff](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/accesslint-diff/SKILL.md) |
-| **`accesslint-scan`** | `SAFE` | Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without edi... | [accesslint-scan](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/accesslint-scan/SKILL.md) |
-| **`agent-reels`** | `CRITICAL` | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owne... | [agent-reels](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-reels/SKILL.md) |
-| **`antigravity-design-expert`** | `SAFE` | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and ... | [antigravity-design-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/antigravity-design-expert/SKILL.md) |
-| **`baseline-ui`** | `CRITICAL` | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or ... | [baseline-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/baseline-ui/SKILL.md) |
-| **`canva-automation`** | `CRITICAL` | Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search tools first for current... | [canva-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/canva-automation/SKILL.md) |
-| **`design-md`** | `SAFE` | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | [design-md](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-md/SKILL.md) |
-| **`design-orchestration`** | `NONE` | Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in the correct order. | [design-orchestration](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-orchestration/SKILL.md) |
-| **`design-philosophy`** | `NONE` | Visual philosophy and art-direction for frontend. Use when creating high-concept work, campaigns, or when the user asks for a visual phil... | [design-philosophy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-philosophy/SKILL.md) |
-| **`design-spatial`** | `CRITICAL` | Design — spatial composition | [design-spatial](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-spatial/SKILL.md) |
-| **`design-spells`** | `SAFE` | Curated micro-interactions and design details that add "magic" and personality to websites and apps. | [design-spells](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-spells/SKILL.md) |
-| **`design-thinking`** | `CRITICAL` | Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cros... | [design-thinking](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/design-thinking/SKILL.md) |
-| **`deterministic-design`** | `SAFE` | Render the UI and prove it's balanced + usable: a deterministic layout audit (centroid / optical-center / pixel-oracle balance via explic... | [deterministic-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deterministic-design/SKILL.md) |
-| **`diagram-generator`** | `SAFE` | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swi... | [diagram-generator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diagram-generator/SKILL.md) |
-| **`favicon`** | `CRITICAL` | Generate favicons from a source image | [favicon](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/favicon/SKILL.md) |
-| **`figma-automation`** | `SAFE` | Automate Figma tasks via Rube MCP (Composio): files, components, design tokens, comments, exports. Always search tools first for current ... | [figma-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/figma-automation/SKILL.md) |
-| **`free-design-resources`** | `SAFE` | Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, lock-in risk, free ti... | [free-design-resources](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/free-design-resources/SKILL.md) |
-| **`lookdev`** | `SAFE` | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or ... | [lookdev](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lookdev/SKILL.md) |
-| **`lookdev-auto`** | `SAFE` | Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled variants into one artifact, as... | [lookdev-auto](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lookdev-auto/SKILL.md) |
-| **`loss-aversion-designer`** | `SAFE` | One sentence - what this skill does and when to invoke it | [loss-aversion-designer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/loss-aversion-designer/SKILL.md) |
-| **`rayden-use`** | `SAFE` | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement | [rayden-use](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/rayden-use/SKILL.md) |
-| **`stitch-ui-design`** | `SAFE` | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create pr... | [stitch-ui-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stitch-ui-design/SKILL.md) |
-| **`theme-factory`** | `CRITICAL` | This skill provides a curated collection of professional font and color themes themes, each with carefully selected color palettes and fo... | [theme-factory](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/theme-factory/SKILL.md) |
-| **`ui-page`** | `CRITICAL` | Scaffold a new mobile page/screen using the StyleSeed layout patterns | [ui-page](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-page/SKILL.md) |
-| **`ui-pattern`** | `CRITICAL` | Generate a composed UI pattern (card layout, list, form section, grid, etc.) using design system primitives | [ui-pattern](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-pattern/SKILL.md) |
-| **`ui-score`** | `CRITICAL` | Score a UI file's design quality 0-100 against StyleSeed's design language — per-category breakdown, the worst offenders, and a prioritiz... | [ui-score](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-score/SKILL.md) |
-| **`ui-setup`** | `CRITICAL` | Interactive setup wizard — guides you step-by-step to configure the design system for your project | [ui-setup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-setup/SKILL.md) |
-| **`ui-skills-root`** | `CRITICAL` | Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI. | [ui-skills-root](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-skills-root/SKILL.md) |
-| **`ui-tokens`** | `CRITICAL` | View, add, or modify design tokens in the StyleSeed design system | [ui-tokens](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-tokens/SKILL.md) |
-| **`ui-visual-validator`** | `SAFE` | Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. | [ui-visual-validator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ui-visual-validator/SKILL.md) |
-| **`ux-audit`** | `SAFE` | Audit screens for UX issues using Nielsen's heuristics and modern mobile UX best practices | [ux-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-audit/SKILL.md) |
-| **`ux-copy`** | `CRITICAL` | Generate UX microcopy (button labels, error messages, empty states, toasts) following a casual-but-polite voice and tone | [ux-copy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-copy/SKILL.md) |
-| **`ux-flow`** | `CRITICAL` | Design user flows and navigation structure following proven UX patterns | [ux-flow](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-flow/SKILL.md) |
-| **`ux-persuasion-engineer`** | `SAFE` | One sentence - what this skill does and when to invoke it | [ux-persuasion-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ux-persuasion-engineer/SKILL.md) |
-| **`uxui-principles`** | `SAFE` | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. | [uxui-principles](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/uxui-principles/SKILL.md) |
-| **`visual-emotion-engineer`** | `SAFE` | One sentence - what this skill does and when to invoke it | [visual-emotion-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/visual-emotion-engineer/SKILL.md) |
-| **`vizcom`** | `SAFE` | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. | [vizcom](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vizcom/SKILL.md) |
-| **`wcag-audit-patterns`** | `SAFE` | Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies. | [wcag-audit-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wcag-audit-patterns/SKILL.md) |
-| **`web-design-guidelines`** | `SAFE` | Review files for compliance with Web Interface Guidelines. | [web-design-guidelines](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web-design-guidelines/SKILL.md) |
-| **`webflow-automation`** | `CRITICAL` | Automate Webflow CMS collections, site publishing, page management, asset uploads, and ecommerce orders via Rube MCP (Composio). Always s... | [webflow-automation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/webflow-automation/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -2302,101 +2381,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="mobile"></a>📂 Mobile (38)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`add-app-clip`** | `CRITICAL` | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app ban... | [add-app-clip](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/add-app-clip/SKILL.md) |
-| **`android-dev`** | `SAFE` | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. | [android-dev](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-dev/SKILL.md) |
-| **`android-jetpack-compose-expert`** | `SAFE` | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material De... | [android-jetpack-compose-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-jetpack-compose-expert/SKILL.md) |
-| **`appium-skill`** | `CRITICAL` | Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Supports real device and ... | [appium-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/appium-skill/SKILL.md) |
-| **`building-native-ui`** | `CRITICAL` | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, ... | [building-native-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/building-native-ui/SKILL.md) |
-| **`earllm-build`** | `SAFE` | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pip... | [earllm-build](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/earllm-build/SKILL.md) |
-| **`eas-app-stores`** | `UNKNOWN` | Curated upstream guidance for Eas App Stores; use when the workflow matches the user goal. | [eas-app-stores](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-app-stores/SKILL.md) |
-| **`eas-simulator`** | `UNKNOWN` | Curated upstream guidance for Eas Simulator; use when the workflow matches the user goal. | [eas-simulator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-simulator/SKILL.md) |
-| **`eas-update-insights`** | `CRITICAL` | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded... | [eas-update-insights](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-update-insights/SKILL.md) |
-| **`eas-workflows`** | `UNKNOWN` | Curated upstream guidance for Eas Workflows; use when the workflow matches the user goal. | [eas-workflows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eas-workflows/SKILL.md) |
-| **`expo-animation`** | `UNKNOWN` | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. | [expo-animation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-animation/SKILL.md) |
-| **`expo-api-routes`** | `CRITICAL` | Guidelines for creating API routes in Expo Router with EAS Hosting | [expo-api-routes](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-api-routes/SKILL.md) |
-| **`expo-brownfield`** | `CRITICAL` | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native... | [expo-brownfield](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-brownfield/SKILL.md) |
-| **`expo-cicd-workflows`** | `CRITICAL` | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Ex... | [expo-cicd-workflows](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-cicd-workflows/SKILL.md) |
-| **`expo-deployment`** | `CRITICAL` | Deploy Expo apps with EAS: build and submit iOS and Android releases, configure build and submit profiles, manage versions and store meta... | [expo-deployment](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-deployment/SKILL.md) |
-| **`expo-dev-client`** | `CRITICAL` | Build Expo app for development | [expo-dev-client](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-dev-client/SKILL.md) |
-| **`expo-examples`** | `CRITICAL` | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated... | [expo-examples](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-examples/SKILL.md) |
-| **`expo-module`** | `CRITICAL` | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module defini... | [expo-module](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-module/SKILL.md) |
-| **`expo-observe`** | `CRITICAL` | Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route metrics, CLI summaries, traces, logs, ... | [expo-observe](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-observe/SKILL.md) |
-| **`expo-tailwind-setup`** | `CRITICAL` | Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling | [expo-tailwind-setup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-tailwind-setup/SKILL.md) |
-| **`expo-ui`** | `CRITICAL` | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Nat... | [expo-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-ui/SKILL.md) |
-| **`expo-ui-jetpack-compose`** | `CRITICAL` | expo-ui-jetpack-compose | [expo-ui-jetpack-compose](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-ui-jetpack-compose/SKILL.md) |
-| **`expo-ui-swift-ui`** | `CRITICAL` | expo-ui-swift-ui | [expo-ui-swift-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/expo-ui-swift-ui/SKILL.md) |
-| **`flutter-expert`** | `SAFE` | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. | [flutter-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/flutter-expert/SKILL.md) |
-| **`ios-debugger-agent`** | `SAFE` | Debug the current iOS project on a booted simulator with XcodeBuildMCP. | [ios-debugger-agent](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-debugger-agent/SKILL.md) |
-| **`ios-developer`** | `CRITICAL` | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store opti... | [ios-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ios-developer/SKILL.md) |
-| **`mobile-design`** | `CRITICAL` | (Mobile-First · Touch-First · Platform-Respectful) | [mobile-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-design/SKILL.md) |
-| **`mobile-developer`** | `CRITICAL` | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integr... | [mobile-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-developer/SKILL.md) |
-| **`mobile-reverse`** | `OFFENSIVE` | Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentation (Frida/Objection),... | [mobile-reverse](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-reverse/SKILL.md) |
-| **`mobile-security-coder`** | `CRITICAL` | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. | [mobile-security-coder](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/mobile-security-coder/SKILL.md) |
-| **`swiftui-expert-skill`** | `CRITICAL` | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localizat... | [swiftui-expert-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-expert-skill/SKILL.md) |
-| **`swiftui-liquid-glass`** | `SAFE` | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. | [swiftui-liquid-glass](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-liquid-glass/SKILL.md) |
-| **`swiftui-performance-audit`** | `SAFE` | Audit SwiftUI performance issues from code review and profiling evidence. | [swiftui-performance-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-performance-audit/SKILL.md) |
-| **`swiftui-ui-patterns`** | `SAFE` | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. | [swiftui-ui-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-ui-patterns/SKILL.md) |
-| **`swiftui-view-refactor`** | `SAFE` | Refactor SwiftUI views into smaller components with stable, explicit data flow. | [swiftui-view-refactor](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/swiftui-view-refactor/SKILL.md) |
-| **`update-swiftui-apis`** | `CRITICAL` | Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements. | [update-swiftui-apis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/update-swiftui-apis/SKILL.md) |
-| **`upgrading-expo`** | `CRITICAL` | Guidelines for upgrading Expo SDK versions and fixing dependency issues | [upgrading-expo](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/upgrading-expo/SKILL.md) |
-| **`use-dom`** | `CRITICAL` | Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. | [use-dom](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/use-dom/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="meta"></a>📂 Meta (38)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`analyze-project`** | `CRITICAL` | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and auto-improves... | [analyze-project](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/analyze-project/SKILL.md) |
-| **`anti-deception`** | `CRITICAL` | Use before responding to pressure for agreement, manufactured urgency, authority appeals, or requests to certify unsupported claims; sepa... | [anti-deception](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/anti-deception/SKILL.md) |
-| **`anti-sycophancy`** | `SAFE` | Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy. | [anti-sycophancy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/anti-sycophancy/SKILL.md) |
-| **`antigravity-skill-orchestrator`** | `SAFE` | A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent... | [antigravity-skill-orchestrator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/antigravity-skill-orchestrator/SKILL.md) |
-| **`audit-context-building`** | `SAFE` | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug finding. | [audit-context-building](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/audit-context-building/SKILL.md) |
-| **`behavioral-modes`** | `CRITICAL` | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type. | [behavioral-modes](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/behavioral-modes/SKILL.md) |
-| **`cc-skill-backend-patterns`** | `CRITICAL` | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API ro... | [cc-skill-backend-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-backend-patterns/SKILL.md) |
-| **`cc-skill-clickhouse-io`** | `CRITICAL` | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. | [cc-skill-clickhouse-io](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-clickhouse-io/SKILL.md) |
-| **`cc-skill-coding-standards`** | `CRITICAL` | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. | [cc-skill-coding-standards](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-coding-standards/SKILL.md) |
-| **`cc-skill-continuous-learning`** | `NONE` | Turn a completed debugging session or repeated user correction into a small, evidence-backed procedure. Use for explicit requests to capt... | [cc-skill-continuous-learning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-continuous-learning/SKILL.md) |
-| **`cc-skill-frontend-patterns`** | `CRITICAL` | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. | [cc-skill-frontend-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-frontend-patterns/SKILL.md) |
-| **`cc-skill-project-guidelines-example`** | `CRITICAL` | Project Guidelines Skill (Example) | [cc-skill-project-guidelines-example](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-project-guidelines-example/SKILL.md) |
-| **`cc-skill-security-review`** | `CRITICAL` | This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implementing authenticatio... | [cc-skill-security-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-security-review/SKILL.md) |
-| **`cc-skill-strategic-compact`** | `NONE` | Prepare a verified checkpoint before condensing an agent conversation at a phase boundary. Use during long tasks when context is repetiti... | [cc-skill-strategic-compact](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-strategic-compact/SKILL.md) |
-| **`context7-auto-research`** | `CRITICAL` | Automatically fetch latest library/framework documentation for Claude Code via Context7 API. Use when you need up-to-date documentation f... | [context7-auto-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/context7-auto-research/SKILL.md) |
-| **`diary`** | `SAFE` | Unified Diary System: A context-preserving automated logger for multi-project development. | [diary](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diary/SKILL.md) |
-| **`evolution`** | `CRITICAL` | This skill enables makepad-skills to self-improve continuously during development. | [evolution](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/evolution/SKILL.md) |
-| **`faf-context`** | `CRITICAL` | Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your stack and only asks for what it can't know (your goal and the hu... | [faf-context](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/faf-context/SKILL.md) |
-| **`filesystem-context`** | `CRITICAL` | Use for file-based context management, dynamic context discovery, and reducing context window bloat. Offload context to files for just-in... | [filesystem-context](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/filesystem-context/SKILL.md) |
-| **`skill-creator`** | `SAFE` | To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming... | [skill-creator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-creator/SKILL.md) |
-| **`skill-creator-ms`** | `CRITICAL` | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new sk... | [skill-creator-ms](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-creator-ms/SKILL.md) |
-| **`skill-developer`** | `CRITICAL` | Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, following Anthropic's official best prac... | [skill-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-developer/SKILL.md) |
-| **`skill-improver`** | `CRITICAL` | Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standards. Use when improving a skill with ... | [skill-improver](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-improver/SKILL.md) |
-| **`skill-installer`** | `SAFE` | Instala, valida, registra e verifica novas skills no ecossistema. 10 checks de seguranca, copia, registro no orchestrator e verificacao p... | [skill-installer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-installer/SKILL.md) |
-| **`skill-issue`** | `SAFE` | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag co... | [skill-issue](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-issue/SKILL.md) |
-| **`skill-optimizer`** | `SAFE` | Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, ... | [skill-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-optimizer/SKILL.md) |
-| **`skill-rails-upgrade`** | `SAFE` | Analyze Rails apps and provide upgrade assessments | [skill-rails-upgrade](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-rails-upgrade/SKILL.md) |
-| **`skill-router`** | `SAFE` | Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best ski... | [skill-router](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-router/SKILL.md) |
-| **`skill-scanner`** | `SAFE` | Security scanner for AI Agent Skills packages. Detects prompt injection, data exfiltration, and malicious code patterns with AST, YARA-X,... | [skill-scanner](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-scanner/SKILL.md) |
-| **`skill-seekers`** | `SAFE` | Automatically detect source types and build AI skills from documentation websites, GitHub repositories, PDFs, or local codebases using Sk... | [skill-seekers](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-seekers/SKILL.md) |
-| **`skill-sentinel`** | `SAFE` | Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencias e relatorios de sa... | [skill-sentinel](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-sentinel/SKILL.md) |
-| **`skill-suggester`** | `SAFE` | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates | [skill-suggester](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-suggester/SKILL.md) |
-| **`skill-writer`** | `CRITICAL` | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills. | [skill-writer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-writer/SKILL.md) |
-| **`the-honoured-one`** | `SAFE` | Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectural changes, or debugg... | [the-honoured-one](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/the-honoured-one/SKILL.md) |
-| **`using-agent-skills`** | `SAFE` | Meta-skill for discovering and invoking the right agent skill for the work at hand, applied at session start. | [using-agent-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/using-agent-skills/SKILL.md) |
-| **`using-superpowers`** | `CRITICAL` | Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response includin... | [using-superpowers](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/using-superpowers/SKILL.md) |
-| **`wgm`** | `SAFE` | Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with determinis... | [wgm](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wgm/SKILL.md) |
-| **`writing-skills`** | `CRITICAL` | Use when creating, updating, or improving agent skills. | [writing-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/writing-skills/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="frontend"></a>📂 Frontend (37)
+## <a id="frontend"></a>📂 Frontend (38)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
@@ -2415,6 +2400,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`gpt-taste`** | `SAFE` | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids. | [gpt-taste](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/gpt-taste/SKILL.md) |
 | **`high-end-visual-design`** | `SAFE` | Use when designing expensive agency-grade interfaces with premium fonts, spatial rhythm, soft depth, and fluid microinteractions. | [high-end-visual-design](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/high-end-visual-design/SKILL.md) |
 | **`industrial-brutalist-ui`** | `SAFE` | Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data. | [industrial-brutalist-ui](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/industrial-brutalist-ui/SKILL.md) |
+| **`json-render`** | `SAFE` | Core framework for defining generative UI schemas, component catalogs, and structured prompt generation from Vercel Labs. | [json-render](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/json-render/SKILL.md) |
 | **`make-interfaces-feel-better`** | `SAFE` | Design engineering principles for making interfaces feel polished with animation, typography, shadows, border-radius, and micro-interacti... | [make-interfaces-feel-better](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/make-interfaces-feel-better/SKILL.md) |
 | **`markstream-angular`** | `CRITICAL` | Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, an... | [markstream-angular](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/markstream-angular/SKILL.md) |
 | **`markstream-custom-components`** | `CRITICAL` | Override Markstream node renderers and add trusted custom tags across Vue, React, Svelte, and Angular using scoped or renderer-local mapp... | [markstream-custom-components](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/markstream-custom-components/SKILL.md) |
@@ -2442,7 +2428,7 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="agent-orchestration"></a>📂 Agent-Orchestration (36)
+## <a id="agent-orchestration"></a>📂 Agent-Orchestration (37)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
@@ -2477,11 +2463,58 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`qoder-delegate`** | `CRITICAL` | Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user explicitly requests it, while the orchestrator retains review and ... | [qoder-delegate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/qoder-delegate/SKILL.md) |
 | **`ralph-loop-yylo`** | `CRITICAL` | Execute exactly one explicitly assigned YYLO Ledger task through the Ralph loop to a validated queued commit. Use only when the user expl... | [ralph-loop-yylo](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ralph-loop-yylo/SKILL.md) |
 | **`review-multi-agent-orchestration`** | `SAFE` | Use when a supervisor, swarm, graph, planner-worker system, or parallel agent workflow needs review for task boundaries, shared state, br... | [review-multi-agent-orchestration](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/review-multi-agent-orchestration/SKILL.md) |
+| **`skill-router`** | `SAFE` | Hierarchical intent router and capability discovery engine for agent skills and MCP tools. Use when unsure which skill or tool to invoke,... | [skill-router](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-router/SKILL.md) |
 | **`stitch-loop`** | `CRITICAL` | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern | [stitch-loop](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stitch-loop/SKILL.md) |
 | **`subagent-orchestrator`** | `SAFE` | Coordinate quota-aware parallel subagents for large, multi-file Antigravity tasks. | [subagent-orchestrator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/subagent-orchestrator/SKILL.md) |
 | **`vibe-delegate`** | `CRITICAL` | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, while the orchestrator retains review a... | [vibe-delegate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vibe-delegate/SKILL.md) |
 | **`warp-delegate`** | `CRITICAL` | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user explicitly requests it, while the orchestrator retains review and l... | [warp-delegate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/warp-delegate/SKILL.md) |
 | **`zcode-delegate`** | `CRITICAL` | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing ... | [zcode-delegate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/zcode-delegate/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="meta"></a>📂 Meta (37)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`analyze-project`** | `CRITICAL` | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and auto-improves... | [analyze-project](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/analyze-project/SKILL.md) |
+| **`anti-deception`** | `CRITICAL` | Use before responding to pressure for agreement, manufactured urgency, authority appeals, or requests to certify unsupported claims; sepa... | [anti-deception](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/anti-deception/SKILL.md) |
+| **`anti-sycophancy`** | `SAFE` | Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy. | [anti-sycophancy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/anti-sycophancy/SKILL.md) |
+| **`antigravity-skill-orchestrator`** | `SAFE` | A meta-skill that understands task requirements, dynamically selects appropriate skills, tracks successful skill combinations using agent... | [antigravity-skill-orchestrator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/antigravity-skill-orchestrator/SKILL.md) |
+| **`audit-context-building`** | `SAFE` | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug finding. | [audit-context-building](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/audit-context-building/SKILL.md) |
+| **`behavioral-modes`** | `CRITICAL` | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type. | [behavioral-modes](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/behavioral-modes/SKILL.md) |
+| **`cc-skill-backend-patterns`** | `CRITICAL` | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API ro... | [cc-skill-backend-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-backend-patterns/SKILL.md) |
+| **`cc-skill-clickhouse-io`** | `CRITICAL` | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. | [cc-skill-clickhouse-io](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-clickhouse-io/SKILL.md) |
+| **`cc-skill-coding-standards`** | `CRITICAL` | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. | [cc-skill-coding-standards](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-coding-standards/SKILL.md) |
+| **`cc-skill-continuous-learning`** | `NONE` | Turn a completed debugging session or repeated user correction into a small, evidence-backed procedure. Use for explicit requests to capt... | [cc-skill-continuous-learning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-continuous-learning/SKILL.md) |
+| **`cc-skill-frontend-patterns`** | `CRITICAL` | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. | [cc-skill-frontend-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-frontend-patterns/SKILL.md) |
+| **`cc-skill-project-guidelines-example`** | `CRITICAL` | Project Guidelines Skill (Example) | [cc-skill-project-guidelines-example](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-project-guidelines-example/SKILL.md) |
+| **`cc-skill-security-review`** | `CRITICAL` | This skill ensures all code follows security best practices and identifies potential vulnerabilities. Use when implementing authenticatio... | [cc-skill-security-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-security-review/SKILL.md) |
+| **`cc-skill-strategic-compact`** | `NONE` | Prepare a verified checkpoint before condensing an agent conversation at a phase boundary. Use during long tasks when context is repetiti... | [cc-skill-strategic-compact](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cc-skill-strategic-compact/SKILL.md) |
+| **`context7-auto-research`** | `CRITICAL` | Automatically fetch latest library/framework documentation for Claude Code via Context7 API. Use when you need up-to-date documentation f... | [context7-auto-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/context7-auto-research/SKILL.md) |
+| **`diary`** | `SAFE` | Unified Diary System: A context-preserving automated logger for multi-project development. | [diary](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diary/SKILL.md) |
+| **`evolution`** | `CRITICAL` | This skill enables makepad-skills to self-improve continuously during development. | [evolution](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/evolution/SKILL.md) |
+| **`faf-context`** | `CRITICAL` | Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your stack and only asks for what it can't know (your goal and the hu... | [faf-context](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/faf-context/SKILL.md) |
+| **`filesystem-context`** | `CRITICAL` | Use for file-based context management, dynamic context discovery, and reducing context window bloat. Offload context to files for just-in... | [filesystem-context](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/filesystem-context/SKILL.md) |
+| **`skill-creator`** | `SAFE` | To create new CLI skills following Anthropic's official best practices with zero manual configuration. This skill automates brainstorming... | [skill-creator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-creator/SKILL.md) |
+| **`skill-creator-ms`** | `CRITICAL` | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new sk... | [skill-creator-ms](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-creator-ms/SKILL.md) |
+| **`skill-developer`** | `CRITICAL` | Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, following Anthropic's official best prac... | [skill-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-developer/SKILL.md) |
+| **`skill-improver`** | `CRITICAL` | Iteratively improve a Claude Code skill using the skill-reviewer agent until it meets quality standards. Use when improving a skill with ... | [skill-improver](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-improver/SKILL.md) |
+| **`skill-installer`** | `SAFE` | Instala, valida, registra e verifica novas skills no ecossistema. 10 checks de seguranca, copia, registro no orchestrator e verificacao p... | [skill-installer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-installer/SKILL.md) |
+| **`skill-issue`** | `SAFE` | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag co... | [skill-issue](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-issue/SKILL.md) |
+| **`skill-optimizer`** | `SAFE` | Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, ... | [skill-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-optimizer/SKILL.md) |
+| **`skill-rails-upgrade`** | `SAFE` | Analyze Rails apps and provide upgrade assessments | [skill-rails-upgrade](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-rails-upgrade/SKILL.md) |
+| **`skill-scanner`** | `SAFE` | Security scanner for AI Agent Skills packages. Detects prompt injection, data exfiltration, and malicious code patterns with AST, YARA-X,... | [skill-scanner](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-scanner/SKILL.md) |
+| **`skill-seekers`** | `SAFE` | Automatically detect source types and build AI skills from documentation websites, GitHub repositories, PDFs, or local codebases using Sk... | [skill-seekers](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-seekers/SKILL.md) |
+| **`skill-sentinel`** | `SAFE` | Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencias e relatorios de sa... | [skill-sentinel](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-sentinel/SKILL.md) |
+| **`skill-suggester`** | `SAFE` | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates | [skill-suggester](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-suggester/SKILL.md) |
+| **`skill-writer`** | `CRITICAL` | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills. | [skill-writer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/skill-writer/SKILL.md) |
+| **`the-honoured-one`** | `SAFE` | Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectural changes, or debugg... | [the-honoured-one](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/the-honoured-one/SKILL.md) |
+| **`using-agent-skills`** | `SAFE` | Meta-skill for discovering and invoking the right agent skill for the work at hand, applied at session start. | [using-agent-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/using-agent-skills/SKILL.md) |
+| **`using-superpowers`** | `CRITICAL` | Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response includin... | [using-superpowers](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/using-superpowers/SKILL.md) |
+| **`wgm`** | `SAFE` | Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with determinis... | [wgm](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/wgm/SKILL.md) |
+| **`writing-skills`** | `CRITICAL` | Use when creating, updating, or improving agent skills. | [writing-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/writing-skills/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -2614,6 +2647,75 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="engineering"></a>📂 Engineering (26)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`ai-agent-evaluation-benchmarking`** | `SAFE` | Autonomous AI agent benchmark evaluation register: task completion rates, planning accuracy, tool invocation precision, and cost benchmarks. | [ai-agent-evaluation-benchmarking](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-agent-evaluation-benchmarking/SKILL.md) |
+| **`ai-agent-tool-routing`** | `SAFE` | Autonomous AI agent tool router register: schema registration, runtime parameter coercion, idempotency keys, and error recovery policies. | [ai-agent-tool-routing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-agent-tool-routing/SKILL.md) |
+| **`ai-code-generation-guardrails`** | `SAFE` | Autonomous AI code generation safety guardrail register: static AST analysis, forbidden import filters, and zero-day vulnerability checks. | [ai-code-generation-guardrails](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-code-generation-guardrails/SKILL.md) |
+| **`ai-prompt-regression-testing`** | `SAFE` | Prompt engineering regression test matrix register: baseline outputs, semantic drift thresholds, judge evaluations, and golden dataset. | [ai-prompt-regression-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-prompt-regression-testing/SKILL.md) |
+| **`cross-chain-relayer-audit`** | `SAFE` | Cross-chain relayer bridge audit register: message hash verifications, replay protection nonces, validator quorum, and withdrawal proofs. | [cross-chain-relayer-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cross-chain-relayer-audit/SKILL.md) |
+| **`defi-yield-strategy-allocator`** | `SAFE` | Multi-vault automated yield strategy allocation register: APY benchmarks, impermanent loss risk tiers, and rebalancing triggers. | [defi-yield-strategy-allocator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/defi-yield-strategy-allocator/SKILL.md) |
+| **`deslop-shared-libs`** | `SAFE` | Find worthwhile shared-code extractions in recent work. (gstack) | [deslop-shared-libs](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deslop-shared-libs/SKILL.md) |
+| **`investigate`** | `SAFE` | Systematic debugging with root cause investigation. (gstack) | [investigate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/investigate/SKILL.md) |
+| **`observability-cloud-planning`** | `SAFE` | Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring scope, alert ownership, cost limits, o... | [observability-cloud-planning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/observability-cloud-planning/SKILL.md) |
+| **`plan-devex-review`** | `SAFE` | Interactive developer experience plan review. (gstack) | [plan-devex-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/plan-devex-review/SKILL.md) |
+| **`plan-eng-review`** | `SAFE` | Eng manager-mode plan review. (gstack) | [plan-eng-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/plan-eng-review/SKILL.md) |
+| **`review`** | `SAFE` | Pre-landing PR review. (gstack) | [review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/review/SKILL.md) |
+| **`smart-contract-formal-verification`** | `SAFE` | Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, and symbolic execution... | [smart-contract-formal-verification](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/smart-contract-formal-verification/SKILL.md) |
+| **`smart-contract-upgrade-governance`** | `SAFE` | Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum. | [smart-contract-upgrade-governance](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/smart-contract-upgrade-governance/SKILL.md) |
+| **`soroban-contract-audit`** | `SAFE` | Soroban smart contract security audit register: authorization checks, panic pathways, integer overflows, and storage footprint verificati... | [soroban-contract-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-contract-audit/SKILL.md) |
+| **`soroban-liquidity-pool`** | `SAFE` | Automated market maker liquidity pool register: constant-product invariant curves, swap fee tiers, and LP token shares for Soroban DeFi. | [soroban-liquidity-pool](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-liquidity-pool/SKILL.md) |
+| **`soroban-oracle-data-feed-audit`** | `SAFE` | DeFi price oracle integration and safety audit register: heartbeat bounds, stale price threshold reversion, and TWAP medianizer validation. | [soroban-oracle-data-feed-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-oracle-data-feed-audit/SKILL.md) |
+| **`soroban-storage-ttl-lifecycle`** | `SAFE` | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries. | [soroban-storage-ttl-lifecycle](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-storage-ttl-lifecycle/SKILL.md) |
+| **`soroban-token-minter`** | `SAFE` | Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar. | [soroban-token-minter](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-token-minter/SKILL.md) |
+| **`stellar-anchor-integration`** | `SAFE` | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle. | [stellar-anchor-integration](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-anchor-integration/SKILL.md) |
+| **`stellar-asset-clawback-compliance`** | `SAFE` | Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, and regulatory audit t... | [stellar-asset-clawback-compliance](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-asset-clawback-compliance/SKILL.md) |
+| **`stellar-escrow-timelock`** | `SAFE` | Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement trig... | [stellar-escrow-timelock](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-escrow-timelock/SKILL.md) |
+| **`stellar-multisig-threshold-coordinator`** | `SAFE` | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for S... | [stellar-multisig-threshold-coordinator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-multisig-threshold-coordinator/SKILL.md) |
+| **`web3-rate-limiting-circuit-breaker`** | `SAFE` | On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers, and multi-sig recovery. | [web3-rate-limiting-circuit-breaker](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web3-rate-limiting-circuit-breaker/SKILL.md) |
+| **`web3-transaction-relayer-pool`** | `SAFE` | Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance replenishment alerts. | [web3-transaction-relayer-pool](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web3-transaction-relayer-pool/SKILL.md) |
+| **`zk-proof-verification-pipeline`** | `SAFE` | Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs, and gas costs. | [zk-proof-verification-pipeline](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/zk-proof-verification-pipeline/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="research"></a>📂 Research (25)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`citation-graph-ingest`** | `SAFE` | Build a TYPED citation/reference graph over an ingested corpus — not just embeddings. Flat similarity retrieval cannot tell you that docu... | [citation-graph-ingest](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/citation-graph-ingest/SKILL.md) |
+| **`deep-research-framework`** | `SAFE` | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with e... | [deep-research-framework](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deep-research-framework/SKILL.md) |
+| **`deepapi`** | `CRITICAL` | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. | [deepapi](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deepapi/SKILL.md) |
+| **`dsh-deepread`** | `SAFE` | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks. | [dsh-deepread](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/dsh-deepread/SKILL.md) |
+| **`efficient-web-research`** | `SAFE` | Protocol for token-efficient web research. Use when accessing URLs, GitHub repos, or running search queries. Prevents full-page fetching ... | [efficient-web-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/efficient-web-research/SKILL.md) |
+| **`entropy-box`** | `CRITICAL` | Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, ... | [entropy-box](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/entropy-box/SKILL.md) |
+| **`fact-check-x-complete`** | `CRITICAL` | Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-ch... | [fact-check-x-complete](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/fact-check-x-complete/SKILL.md) |
+| **`gemini-deep-research`** | `CRITICAL` | Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report ... | [gemini-deep-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/gemini-deep-research/SKILL.md) |
+| **`helium-mcp`** | `SAFE` | Connect to Helium's MCP server for news research, media bias analysis, balanced perspectives, stock/options data, and semantic meme searc... | [helium-mcp](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/helium-mcp/SKILL.md) |
+| **`ii-commons`** | `SAFE` | Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs. | [ii-commons](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ii-commons/SKILL.md) |
+| **`jev-social`** | `CRITICAL` | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning source-linked eviden... | [jev-social](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/jev-social/SKILL.md) |
+| **`last30days`** | `CRITICAL` | Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for the user's target tool. | [last30days](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/last30days/SKILL.md) |
+| **`linkdigest-social-link-reader`** | `SAFE` | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key po... | [linkdigest-social-link-reader](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/linkdigest-social-link-reader/SKILL.md) |
+| **`longbridge-research`** | `UNKNOWN` | Curated upstream guidance for Longbridge Research; use when the workflow matches the user goal. | [longbridge-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/longbridge-research/SKILL.md) |
+| **`multi-source-search`** | `SAFE` | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and g... | [multi-source-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/multi-source-search/SKILL.md) |
+| **`news-sentiment-engine`** | `CRITICAL` | Multi-source RSS news aggregation with Claude-powered sentiment analysis and structured briefing output | [news-sentiment-engine](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/news-sentiment-engine/SKILL.md) |
+| **`oss-hunter`** | `SAFE` | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. | [oss-hunter](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/oss-hunter/SKILL.md) |
+| **`papers-skill`** | `SAFE` | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF te... | [papers-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/papers-skill/SKILL.md) |
+| **`people-data`** | `SAFE` | Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channe... | [people-data](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/people-data/SKILL.md) |
+| **`pi-web-search`** | `SAFE` | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. | [pi-web-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pi-web-search/SKILL.md) |
+| **`research-prompt`** | `SAFE` | Turn vague research needs into one precise deep-research prompt with context and output criteria. | [research-prompt](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/research-prompt/SKILL.md) |
+| **`strategic-reading`** | `SAFE` | Read a book, article, transcript, or case study through the lens of a specific strategic problem you're facing. Produces an applied playb... | [strategic-reading](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/strategic-reading/SKILL.md) |
+| **`survey-generator`** | `SAFE` | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. | [survey-generator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/survey-generator/SKILL.md) |
+| **`system-prompt-lookup`** | `SAFE` | Checks what a shipped AI product's system prompt and tool schema actually say, by reading a dated archive of captured prompts instead of ... | [system-prompt-lookup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/system-prompt-lookup/SKILL.md) |
+| **`youtube-transcript`** | `SAFE` | Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output. | [youtube-transcript](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/youtube-transcript/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="ai-agents"></a>📂 Ai-Agents (24)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -2647,63 +2749,32 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="research"></a>📂 Research (23)
+## <a id="memory"></a>📂 Memory (22)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
-| **`deep-research-framework`** | `SAFE` | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with e... | [deep-research-framework](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deep-research-framework/SKILL.md) |
-| **`deepapi`** | `CRITICAL` | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. | [deepapi](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/deepapi/SKILL.md) |
-| **`dsh-deepread`** | `SAFE` | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks. | [dsh-deepread](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/dsh-deepread/SKILL.md) |
-| **`efficient-web-research`** | `SAFE` | Protocol for token-efficient web research. Use when accessing URLs, GitHub repos, or running search queries. Prevents full-page fetching ... | [efficient-web-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/efficient-web-research/SKILL.md) |
-| **`entropy-box`** | `CRITICAL` | Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, ... | [entropy-box](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/entropy-box/SKILL.md) |
-| **`fact-check-x-complete`** | `CRITICAL` | Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-ch... | [fact-check-x-complete](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/fact-check-x-complete/SKILL.md) |
-| **`gemini-deep-research`** | `CRITICAL` | Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report ... | [gemini-deep-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/gemini-deep-research/SKILL.md) |
-| **`helium-mcp`** | `SAFE` | Connect to Helium's MCP server for news research, media bias analysis, balanced perspectives, stock/options data, and semantic meme searc... | [helium-mcp](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/helium-mcp/SKILL.md) |
-| **`ii-commons`** | `SAFE` | Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs. | [ii-commons](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ii-commons/SKILL.md) |
-| **`jev-social`** | `CRITICAL` | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning source-linked eviden... | [jev-social](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/jev-social/SKILL.md) |
-| **`last30days`** | `CRITICAL` | Research a topic from the last 30 days on Reddit + X + Web, become an expert, and write copy-paste-ready prompts for the user's target tool. | [last30days](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/last30days/SKILL.md) |
-| **`linkdigest-social-link-reader`** | `SAFE` | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key po... | [linkdigest-social-link-reader](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/linkdigest-social-link-reader/SKILL.md) |
-| **`longbridge-research`** | `UNKNOWN` | Curated upstream guidance for Longbridge Research; use when the workflow matches the user goal. | [longbridge-research](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/longbridge-research/SKILL.md) |
-| **`multi-source-search`** | `SAFE` | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and g... | [multi-source-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/multi-source-search/SKILL.md) |
-| **`news-sentiment-engine`** | `CRITICAL` | Multi-source RSS news aggregation with Claude-powered sentiment analysis and structured briefing output | [news-sentiment-engine](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/news-sentiment-engine/SKILL.md) |
-| **`oss-hunter`** | `SAFE` | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. | [oss-hunter](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/oss-hunter/SKILL.md) |
-| **`papers-skill`** | `SAFE` | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF te... | [papers-skill](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/papers-skill/SKILL.md) |
-| **`people-data`** | `SAFE` | Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channe... | [people-data](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/people-data/SKILL.md) |
-| **`pi-web-search`** | `SAFE` | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. | [pi-web-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pi-web-search/SKILL.md) |
-| **`research-prompt`** | `SAFE` | Turn vague research needs into one precise deep-research prompt with context and output criteria. | [research-prompt](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/research-prompt/SKILL.md) |
-| **`survey-generator`** | `SAFE` | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. | [survey-generator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/survey-generator/SKILL.md) |
-| **`system-prompt-lookup`** | `SAFE` | Checks what a shipped AI product's system prompt and tool schema actually say, by reading a dated archive of captured prompts instead of ... | [system-prompt-lookup](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/system-prompt-lookup/SKILL.md) |
-| **`youtube-transcript`** | `SAFE` | Fetch YouTube transcripts through DeepAPI or local fallback tooling and save clean text output. | [youtube-transcript](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/youtube-transcript/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="engineering"></a>📂 Engineering (21)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`ai-agent-evaluation-benchmarking`** | `SAFE` | Autonomous AI agent benchmark evaluation register: task completion rates, planning accuracy, tool invocation precision, and cost benchmarks. | [ai-agent-evaluation-benchmarking](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-agent-evaluation-benchmarking/SKILL.md) |
-| **`ai-agent-tool-routing`** | `SAFE` | Autonomous AI agent tool router register: schema registration, runtime parameter coercion, idempotency keys, and error recovery policies. | [ai-agent-tool-routing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-agent-tool-routing/SKILL.md) |
-| **`ai-code-generation-guardrails`** | `SAFE` | Autonomous AI code generation safety guardrail register: static AST analysis, forbidden import filters, and zero-day vulnerability checks. | [ai-code-generation-guardrails](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-code-generation-guardrails/SKILL.md) |
-| **`ai-prompt-regression-testing`** | `SAFE` | Prompt engineering regression test matrix register: baseline outputs, semantic drift thresholds, judge evaluations, and golden dataset. | [ai-prompt-regression-testing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-prompt-regression-testing/SKILL.md) |
-| **`cross-chain-relayer-audit`** | `SAFE` | Cross-chain relayer bridge audit register: message hash verifications, replay protection nonces, validator quorum, and withdrawal proofs. | [cross-chain-relayer-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/cross-chain-relayer-audit/SKILL.md) |
-| **`defi-yield-strategy-allocator`** | `SAFE` | Multi-vault automated yield strategy allocation register: APY benchmarks, impermanent loss risk tiers, and rebalancing triggers. | [defi-yield-strategy-allocator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/defi-yield-strategy-allocator/SKILL.md) |
-| **`observability-cloud-planning`** | `SAFE` | Build a cloud, SLO, and incident-readiness register after intake. Use when an SME needs monitoring scope, alert ownership, cost limits, o... | [observability-cloud-planning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/observability-cloud-planning/SKILL.md) |
-| **`smart-contract-formal-verification`** | `SAFE` | Foundry and Soroban formal invariant verification register: state transition rules, boundary invariant properties, and symbolic execution... | [smart-contract-formal-verification](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/smart-contract-formal-verification/SKILL.md) |
-| **`smart-contract-upgrade-governance`** | `SAFE` | Soroban WASM upgrade governance register: executable bytecode hash, timelocked migration delays, and multi-sig authorization quorum. | [smart-contract-upgrade-governance](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/smart-contract-upgrade-governance/SKILL.md) |
-| **`soroban-contract-audit`** | `SAFE` | Soroban smart contract security audit register: authorization checks, panic pathways, integer overflows, and storage footprint verificati... | [soroban-contract-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-contract-audit/SKILL.md) |
-| **`soroban-liquidity-pool`** | `SAFE` | Automated market maker liquidity pool register: constant-product invariant curves, swap fee tiers, and LP token shares for Soroban DeFi. | [soroban-liquidity-pool](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-liquidity-pool/SKILL.md) |
-| **`soroban-oracle-data-feed-audit`** | `SAFE` | DeFi price oracle integration and safety audit register: heartbeat bounds, stale price threshold reversion, and TWAP medianizer validation. | [soroban-oracle-data-feed-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-oracle-data-feed-audit/SKILL.md) |
-| **`soroban-storage-ttl-lifecycle`** | `SAFE` | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries. | [soroban-storage-ttl-lifecycle](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-storage-ttl-lifecycle/SKILL.md) |
-| **`soroban-token-minter`** | `SAFE` | Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar. | [soroban-token-minter](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/soroban-token-minter/SKILL.md) |
-| **`stellar-anchor-integration`** | `SAFE` | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle. | [stellar-anchor-integration](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-anchor-integration/SKILL.md) |
-| **`stellar-asset-clawback-compliance`** | `SAFE` | Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, and regulatory audit t... | [stellar-asset-clawback-compliance](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-asset-clawback-compliance/SKILL.md) |
-| **`stellar-escrow-timelock`** | `SAFE` | Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement trig... | [stellar-escrow-timelock](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-escrow-timelock/SKILL.md) |
-| **`stellar-multisig-threshold-coordinator`** | `SAFE` | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for S... | [stellar-multisig-threshold-coordinator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/stellar-multisig-threshold-coordinator/SKILL.md) |
-| **`web3-rate-limiting-circuit-breaker`** | `SAFE` | On-chain and relayer rate-limiting circuit breaker register: throughput thresholds, emergency pause triggers, and multi-sig recovery. | [web3-rate-limiting-circuit-breaker](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web3-rate-limiting-circuit-breaker/SKILL.md) |
-| **`web3-transaction-relayer-pool`** | `SAFE` | Gasless transaction relayer node pool register: fee sponsorship limits, nonce synchronization, and balance replenishment alerts. | [web3-transaction-relayer-pool](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/web3-transaction-relayer-pool/SKILL.md) |
-| **`zk-proof-verification-pipeline`** | `SAFE` | Zero-knowledge cryptographic verification pipeline register: proving system, circuit verification keys, public inputs, and gas costs. | [zk-proof-verification-pipeline](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/zk-proof-verification-pipeline/SKILL.md) |
+| **`agent-memory-discipline`** | `SAFE` | Rules for when an agent should recall from long-term memory before acting and when it should save decisions, corrections and failures aft... | [agent-memory-discipline](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-memory-discipline/SKILL.md) |
+| **`agent-memory-systems`** | `SAFE` | Memory is the cornerstone of intelligent agents. Without it, every interaction starts from zero. This skill covers the architecture of ag... | [agent-memory-systems](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-memory-systems/SKILL.md) |
+| **`brain-ingest-gate`** | `SAFE` | Pre-write quality gate for content entering the brain. No raw copies: a bare cp/mv into the brain repo is a bug. Before any new page land... | [brain-ingest-gate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brain-ingest-gate/SKILL.md) |
+| **`brain-link-discipline`** | `SAFE` | When you report a brain page to the user — created, edited, committed, or relayed from a subagent — a working link is part of the deliver... | [brain-link-discipline](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brain-link-discipline/SKILL.md) |
+| **`brain-ops`** | `SAFE` | Brain knowledge base operations. The core read/write cycle: brain-first lookup, read-enrich-write loop, source attribution, ambient enric... | [brain-ops](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brain-ops/SKILL.md) |
+| **`brain-taxonomist`** | `SAFE` | Filing gate for ALL brain writes. Consulted before creating any new brain page to determine the correct path. Reads the ACTIVE schema pac... | [brain-taxonomist](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/brain-taxonomist/SKILL.md) |
+| **`capture`** | `SAFE` | Save any thought or content into the brain via one CLI command. The single human-facing entrypoint that replaces "put_page vs commit-then... | [capture](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/capture/SKILL.md) |
+| **`citation-fixer`** | `SAFE` | Audit and fix citation formatting across brain pages. Ensures every fact has an inline [Source: ...] citation matching the standard forma... | [citation-fixer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/citation-fixer/SKILL.md) |
+| **`company-brainify`** | `SAFE` | Extract a sanitized shared team/company brain from a personal brain. Strips internal ratings, compensation, performance assessments, rete... | [company-brainify](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/company-brainify/SKILL.md) |
+| **`concept-synthesis`** | `SAFE` | Deduplicate and synthesize raw concept stubs into a tiered intellectual map (T1 Canon to T4 Riff), tracing idea evolution across sources ... | [concept-synthesis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/concept-synthesis/SKILL.md) |
+| **`context-audit`** | `SAFE` | Token-hygiene audit of the always-loaded context stack — CLAUDE.md, AGENTS.md, auto-memory MEMORY.md, and the bootstrap-rendered identity... | [context-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/context-audit/SKILL.md) |
+| **`context-window-management`** | `CRITICAL` | Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot | [context-window-management](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/context-window-management/SKILL.md) |
+| **`conversation-memory`** | `CRITICAL` | Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory | [conversation-memory](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/conversation-memory/SKILL.md) |
+| **`correction-pipeline`** | `SAFE` | When the user corrects a factual error, root-cause it immediately. Don't just note the correction — trace the error to its source, fix th... | [correction-pipeline](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/correction-pipeline/SKILL.md) |
+| **`gstack-learn`** | `SAFE` | Manage project learnings. | [gstack-learn](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/gstack-learn/SKILL.md) |
+| **`hierarchical-agent-memory`** | `SAFE` | Scoped CLAUDE.md memory system that reduces context token spend. Creates directory-level context files, tracks savings via dashboard, and... | [hierarchical-agent-memory](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/hierarchical-agent-memory/SKILL.md) |
+| **`idea-lineage`** | `SAFE` | Trace one idea's evolution through the brain: first mention, best articulation, related concepts, reversals, contradictions, abandoned br... | [idea-lineage](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/idea-lineage/SKILL.md) |
+| **`memory-systems`** | `SAFE` | Design short-term, long-term, and graph-based memory architectures. Use when building agents that must persist across sessions, needing t... | [memory-systems](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/memory-systems/SKILL.md) |
+| **`recallmax`** | `SAFE` | FREE — God-tier long-context memory for AI agents. Injects 500K-1M clean tokens, auto-summarizes with tone/intent preservation, compresse... | [recallmax](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/recallmax/SKILL.md) |
+| **`setup-gbrain`** | `SAFE` | Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust... | [setup-gbrain](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/setup-gbrain/SKILL.md) |
+| **`sync-gbrain`** | `SAFE` | Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md. (gstack) | [sync-gbrain](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/sync-gbrain/SKILL.md) |
+| **`voice-note-ingest`** | `SAFE` | Ingest a voice note with exact-phrasing preservation (never paraphrased). Routes content to originals/, concepts/, people/, companies/, i... | [voice-note-ingest](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/voice-note-ingest/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -2763,33 +2834,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`unity-ai-game-creator`** | `SAFE` | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-... | [unity-ai-game-creator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unity-ai-game-creator/SKILL.md) |
 | **`unity-developer`** | `CRITICAL` | Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, a... | [unity-developer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unity-developer/SKILL.md) |
 | **`unity-ecs-patterns`** | `SAFE` | Production patterns for Unity's Data-Oriented Technology Stack (DOTS) including Entity Component System, Job System, and Burst Compiler. | [unity-ecs-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unity-ecs-patterns/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="data-ai"></a>📂 Data-Ai (18)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`agent-friendly-apis`** | `SAFE` | Companion skill for the Agent-Friendly APIs course on Vercel Academy. Design APIs optimized for LLM agent calling. | [agent-friendly-apis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-friendly-apis/SKILL.md) |
-| **`ai-engineering-toolkit`** | `OFFENSIVE` | 6 production-ready AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent... | [ai-engineering-toolkit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-engineering-toolkit/SKILL.md) |
-| **`clarity-gate`** | `CRITICAL` | Pre-ingestion verification for epistemic quality in RAG systems. Ensures documents are properly qualified before entering knowledge bases... | [clarity-gate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/clarity-gate/SKILL.md) |
-| **`embedding-strategies`** | `CRITICAL` | Guide to selecting and optimizing embedding models for vector search applications. | [embedding-strategies](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/embedding-strategies/SKILL.md) |
-| **`exa-search`** | `CRITICAL` | Semantic search, similar content discovery, and structured research using Exa API. Use when you need semantic/embeddings-based search, fi... | [exa-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/exa-search/SKILL.md) |
-| **`filesystem-agents`** | `SAFE` | Companion skill for the Building Filesystem Agents course on Vercel Academy. Implement persistent filesystem memory for AI agents. | [filesystem-agents](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/filesystem-agents/SKILL.md) |
-| **`llm-app-patterns`** | `CRITICAL` | Architecture and integration sketches for LLM applications, with explicit retrieval, tool, privacy and verification boundaries. | [llm-app-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/llm-app-patterns/SKILL.md) |
-| **`local-llm-expert`** | `SAFE` | Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, and LM Studio. Expert... | [local-llm-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/local-llm-expert/SKILL.md) |
-| **`next-cache-components-adoption`** | `SAFE` | Adopt Next.js 16.3+ Cache Components and use-cache directive across pages and data access layers. | [next-cache-components-adoption](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-cache-components-adoption/SKILL.md) |
-| **`notebooklm`** | `CRITICAL` | Interact with Google NotebookLM to query documentation with Gemini's source-grounded answers. Each question opens a fresh browser session... | [notebooklm](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/notebooklm/SKILL.md) |
-| **`rag-engineer`** | `CRITICAL` | Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval... | [rag-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/rag-engineer/SKILL.md) |
-| **`recsys-pipeline-architect`** | `SAFE` | Designs composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect fram... | [recsys-pipeline-architect](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/recsys-pipeline-architect/SKILL.md) |
-| **`seek-and-analyze-video`** | `SAFE` | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence | [seek-and-analyze-video](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/seek-and-analyze-video/SKILL.md) |
-| **`similarity-search-patterns`** | `SAFE` | Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or... | [similarity-search-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/similarity-search-patterns/SKILL.md) |
-| **`slack-agents`** | `SAFE` | Companion skill for the Building Slack Agents course on Vercel Academy. Scaffold, test, and deploy Slack AI bots. | [slack-agents](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/slack-agents/SKILL.md) |
-| **`tavily-web`** | `CRITICAL` | Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you need to search the web for current inf... | [tavily-web](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tavily-web/SKILL.md) |
-| **`vector-database-engineer`** | `CRITICAL` | Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgv... | [vector-database-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vector-database-engineer/SKILL.md) |
-| **`vector-index-tuning`** | `SAFE` | Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or... | [vector-index-tuning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vector-index-tuning/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -2948,6 +2992,29 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`scala`** | `SAFE` | Language-specific super-code guidelines for scala. | [scala](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/super-code/scala/SKILL.md) |
 | **`swift`** | `SAFE` | Language-specific super-code guidelines for swift. | [swift](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/super-code/swift/SKILL.md) |
 | **`typescript`** | `SAFE` | Language-specific super-code guidelines for typescript. | [typescript](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/super-code/typescript/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="data-ai"></a>📂 Data-Ai (14)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`ai-engineering-toolkit`** | `OFFENSIVE` | 6 production-ready AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent... | [ai-engineering-toolkit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ai-engineering-toolkit/SKILL.md) |
+| **`clarity-gate`** | `CRITICAL` | Pre-ingestion verification for epistemic quality in RAG systems. Ensures documents are properly qualified before entering knowledge bases... | [clarity-gate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/clarity-gate/SKILL.md) |
+| **`embedding-strategies`** | `CRITICAL` | Guide to selecting and optimizing embedding models for vector search applications. | [embedding-strategies](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/embedding-strategies/SKILL.md) |
+| **`exa-search`** | `CRITICAL` | Semantic search, similar content discovery, and structured research using Exa API. Use when you need semantic/embeddings-based search, fi... | [exa-search](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/exa-search/SKILL.md) |
+| **`llm-app-patterns`** | `CRITICAL` | Architecture and integration sketches for LLM applications, with explicit retrieval, tool, privacy and verification boundaries. | [llm-app-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/llm-app-patterns/SKILL.md) |
+| **`local-llm-expert`** | `SAFE` | Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, and LM Studio. Expert... | [local-llm-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/local-llm-expert/SKILL.md) |
+| **`notebooklm`** | `CRITICAL` | Interact with Google NotebookLM to query documentation with Gemini's source-grounded answers. Each question opens a fresh browser session... | [notebooklm](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/notebooklm/SKILL.md) |
+| **`rag-engineer`** | `CRITICAL` | Expert in building Retrieval-Augmented Generation systems. Masters embedding models, vector databases, chunking strategies, and retrieval... | [rag-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/rag-engineer/SKILL.md) |
+| **`recsys-pipeline-architect`** | `SAFE` | Designs composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect fram... | [recsys-pipeline-architect](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/recsys-pipeline-architect/SKILL.md) |
+| **`seek-and-analyze-video`** | `SAFE` | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence | [seek-and-analyze-video](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/seek-and-analyze-video/SKILL.md) |
+| **`similarity-search-patterns`** | `SAFE` | Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest neighbor queries, or... | [similarity-search-patterns](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/similarity-search-patterns/SKILL.md) |
+| **`tavily-web`** | `CRITICAL` | Web search, content extraction, crawling, and research capabilities using Tavily API. Use when you need to search the web for current inf... | [tavily-web](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tavily-web/SKILL.md) |
+| **`vector-database-engineer`** | `CRITICAL` | Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgv... | [vector-database-engineer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vector-database-engineer/SKILL.md) |
+| **`vector-index-tuning`** | `SAFE` | Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or... | [vector-index-tuning](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vector-index-tuning/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3116,24 +3183,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="general"></a>📂 General (9)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`antigravity-agent-manager`** | `CRITICAL` | Configure and orchestrate parallel agents using the standalone Antigravity 2.0 Agent Manager and Antigravity IDE. | [antigravity-agent-manager](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/antigravity-agent-manager/SKILL.md) |
-| **`building-agents-with-eve`** | `SAFE` | Companion skill for the Building Agents with Eve course on Vercel Academy. Build autonomous agents with approval workflows. | [building-agents-with-eve](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/building-agents-with-eve/SKILL.md) |
-| **`json-render`** | `SAFE` | Core framework for defining generative UI schemas, component catalogs, and structured prompt generation from Vercel Labs. | [json-render](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/json-render/SKILL.md) |
-| **`next-bundle-optimizer`** | `SAFE` | Audit and reduce Next.js browser initial-load bundle work, code-splitting, dynamic imports, and package deduplication. | [next-bundle-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-bundle-optimizer/SKILL.md) |
-| **`next-cache-components-optimizer`** | `SAFE` | Optimize cache keys, cache boundaries, tags, and revalidation strategies for Next.js Cache Components. | [next-cache-components-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-cache-components-optimizer/SKILL.md) |
-| **`next-dev-loop`** | `SAFE` | Verify Next.js runtime behavior after editing code using Turbopack, Fast Refresh, and runtime assertion. | [next-dev-loop](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-dev-loop/SKILL.md) |
-| **`next-partial-prefetching-adoption`** | `SAFE` | Enable and configure Next.js Partial Prefetching (PPR) for instant shell rendering and streaming dynamic content. | [next-partial-prefetching-adoption](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-partial-prefetching-adoption/SKILL.md) |
-| **`next-partial-prefetching-optimizer`** | `SAFE` | Fine-tune Suspense boundaries, static shells, and prefetch hit rates in Next.js applications. | [next-partial-prefetching-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-partial-prefetching-optimizer/SKILL.md) |
-| **`subscription-store`** | `SAFE` | Companion skill for the Launch a Subscription Store course on Vercel Academy. Build Stripe subscription storefronts with Next.js. | [subscription-store](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/subscription-store/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
 ## <a id="agent-squad"></a>📂 Agent-Squad (8)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3202,17 +3251,18 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="memory"></a>📂 Memory (7)
+## <a id="video"></a>📂 Video (8)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
-| **`agent-memory-discipline`** | `SAFE` | Rules for when an agent should recall from long-term memory before acting and when it should save decisions, corrections and failures aft... | [agent-memory-discipline](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-memory-discipline/SKILL.md) |
-| **`agent-memory-systems`** | `SAFE` | Memory is the cornerstone of intelligent agents. Without it, every interaction starts from zero. This skill covers the architecture of ag... | [agent-memory-systems](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-memory-systems/SKILL.md) |
-| **`context-window-management`** | `CRITICAL` | Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot | [context-window-management](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/context-window-management/SKILL.md) |
-| **`conversation-memory`** | `CRITICAL` | Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory | [conversation-memory](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/conversation-memory/SKILL.md) |
-| **`hierarchical-agent-memory`** | `SAFE` | Scoped CLAUDE.md memory system that reduces context token spend. Creates directory-level context files, tracks savings via dashboard, and... | [hierarchical-agent-memory](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/hierarchical-agent-memory/SKILL.md) |
-| **`memory-systems`** | `SAFE` | Design short-term, long-term, and graph-based memory architectures. Use when building agents that must persist across sessions, needing t... | [memory-systems](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/memory-systems/SKILL.md) |
-| **`recallmax`** | `SAFE` | FREE — God-tier long-context memory for AI agents. Injects 500K-1M clean tokens, auto-summarizes with tone/intent preservation, compresse... | [recallmax](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/recallmax/SKILL.md) |
+| **`ffmpeg`** | `SAFE` | Provides FFmpeg commands and filter recipes for video automation pipelines - format conversion, resizing, trimming, audio mixing, subtitl... | [ffmpeg](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg/SKILL.md) |
+| **`ffmpeg-format-conversion`** | `SAFE` | Convert media files between formats - video containers, audio formats, and codec transcoding | [ffmpeg-format-conversion](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-format-conversion/SKILL.md) |
+| **`ffmpeg-media-info`** | `SAFE` | Analyze media file properties - duration, resolution, bitrate, codecs, and stream information | [ffmpeg-media-info](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-media-info/SKILL.md) |
+| **`ffmpeg-toolkit`** | `SAFE` | Advanced local FFmpeg editing suite with 42 Python tools: cut, join, fit, caption, loudness, color/LUT, sync, silence removal, look sheet... | [ffmpeg-toolkit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-toolkit/SKILL.md) |
+| **`ffmpeg-video-editing`** | `SAFE` | Cut, trim, concatenate, and split video files - basic video editing operations | [ffmpeg-video-editing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-video-editing/SKILL.md) |
+| **`ffmpeg-video-filters`** | `SAFE` | Apply video filters - scale, crop, watermark, speed, blur, and visual effects | [ffmpeg-video-filters](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-video-filters/SKILL.md) |
+| **`ffmpeg-video-processing`** | `SAFE` | Comprehensive video manipulation recipes: aspect ratio conversion, letterbox padding, subtitle embedding/burning, and audio track replace... | [ffmpeg-video-processing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-video-processing/SKILL.md) |
+| **`youtube-notetaker`** | `SAFE` | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | [youtube-notetaker](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/youtube-notetaker/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3250,6 +3300,22 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="product"></a>📂 Product (7)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`before-you-build`** | `SAFE` | Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals. | [before-you-build](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/before-you-build/SKILL.md) |
+| **`idea-autopsy`** | `CRITICAL` | Autopsy a business idea before you build it: kill-list check, five hard filters, a free-AI one-prompt test, live ad-market verification, ... | [idea-autopsy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/idea-autopsy/SKILL.md) |
+| **`office-hours`** | `SAFE` | YC Office Hours — two modes. (gstack) | [office-hours](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/office-hours/SKILL.md) |
+| **`plan-ceo-review`** | `SAFE` | CEO/founder-mode plan review. (gstack) | [plan-ceo-review](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/plan-ceo-review/SKILL.md) |
+| **`product-decision-agent`** | `SAFE` | 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。 | [product-decision-agent](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/product-decision-agent/SKILL.md) |
+| **`shopify-review-triage`** | `NONE` | Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, pricing confusion, featur... | [shopify-review-triage](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/shopify-review-triage/SKILL.md) |
+| **`spec`** | `SAFE` | Turn vague intent into a precise, executable spec in five phases. (gstack) | [spec](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/spec/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="browser-automation"></a>📂 Browser-Automation (7)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3282,21 +3348,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="education"></a>📂 Education (6)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`academy`** | `SAFE` | Interactive learning companion and curriculum guide for Vercel Academy courses and agent architectures. | [academy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/academy/SKILL.md) |
-| **`examprep-ai`** | `SAFE` | Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theory, numericals, MCQs... | [examprep-ai](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/examprep-ai/SKILL.md) |
-| **`learn`** | `SAFE` | Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercise... | [learn](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/learn/SKILL.md) |
-| **`lesson-generator`** | `SAFE` | Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links. | [lesson-generator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lesson-generator/SKILL.md) |
-| **`puzzle-activity-planner`** | `SAFE` | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links | [puzzle-activity-planner](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/puzzle-activity-planner/SKILL.md) |
-| **`teach`** | `SAFE` | Teach the user a new skill or concept, within this workspace. | [teach](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/teach/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
 ## <a id="creative"></a>📂 Creative (6)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3312,6 +3363,21 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="performance"></a>📂 Performance (6)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`benchmark`** | `SAFE` | Web performance regression detection. (gstack) | [benchmark](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/benchmark/SKILL.md) |
+| **`next-bundle-optimizer`** | `SAFE` | Audit and reduce Next.js browser initial-load bundle work, code-splitting, dynamic imports, and package deduplication. | [next-bundle-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-bundle-optimizer/SKILL.md) |
+| **`next-cache-components-adoption`** | `SAFE` | Adopt Next.js 16.3+ Cache Components and use-cache directive across pages and data access layers. | [next-cache-components-adoption](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-cache-components-adoption/SKILL.md) |
+| **`next-cache-components-optimizer`** | `SAFE` | Optimize cache keys, cache boundaries, tags, and revalidation strategies for Next.js Cache Components. | [next-cache-components-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-cache-components-optimizer/SKILL.md) |
+| **`next-partial-prefetching-adoption`** | `SAFE` | Enable and configure Next.js Partial Prefetching (PPR) for instant shell rendering and streaming dynamic content. | [next-partial-prefetching-adoption](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-partial-prefetching-adoption/SKILL.md) |
+| **`next-partial-prefetching-optimizer`** | `SAFE` | Fine-tune Suspense boundaries, static shells, and prefetch hit rates in Next.js applications. | [next-partial-prefetching-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/next-partial-prefetching-optimizer/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="development-and-testing"></a>📂 Development-And-Testing (6)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3322,6 +3388,21 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`openclaw-github-repo-commander`** | `SAFE` | 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis | [openclaw-github-repo-commander](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/openclaw-github-repo-commander/SKILL.md) |
 | **`systematic-debugging`** | `CRITICAL` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | [systematic-debugging](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/systematic-debugging/SKILL.md) |
 | **`test-fixing`** | `SAFE` | Systematically identify and fix all failing tests using smart grouping strategies. Use when explicitly asks to fix tests ("fix these test... | [test-fixing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-fixing/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="writing"></a>📂 Writing (6)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`bulletmind`** | `SAFE` | Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and structured thinking. | [bulletmind](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/bulletmind/SKILL.md) |
+| **`draft-in-voice`** | `SAFE` | Ghostwrite content in a specific person's voice from a VALIDATED voice profile — tweets, replies, short posts, launch copy, recruiting bl... | [draft-in-voice](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/draft-in-voice/SKILL.md) |
+| **`email-issue-fixer`** | `SAFE` | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the cor... | [email-issue-fixer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/email-issue-fixer/SKILL.md) |
+| **`short`** | `SAFE` | Rewrite the previous response more briefly while preserving the substance. | [short](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/short/SKILL.md) |
+| **`tech-writing-proofread`** | `SAFE` | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized... | [tech-writing-proofread](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tech-writing-proofread/SKILL.md) |
+| **`unslop`** | `SAFE` | Post-process AI-generated text through the unslop CLI to strip AI writing patterns before publishing | [unslop](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unslop/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3367,21 +3448,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`writer`** | `SAFE` | Document creation, format conversion (ODT/DOCX/PDF), mail merge, and automation with LibreOffice Writer. | [writer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/libreoffice/writer/SKILL.md) |
 | **`pdf-conversion-router`** | `SAFE` | Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the agent must choose the... | [pdf-conversion-router](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pdf-conversion-router/SKILL.md) |
 | **`pdf-official`** | `CRITICAL` | This guide covers essential PDF processing operations using Python libraries and command-line tools. For advanced features, JavaScript li... | [pdf-official](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pdf-official/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="video"></a>📂 Video (6)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`ffmpeg`** | `SAFE` | Provides FFmpeg commands and filter recipes for video automation pipelines - format conversion, resizing, trimming, audio mixing, subtitl... | [ffmpeg](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg/SKILL.md) |
-| **`ffmpeg-format-conversion`** | `SAFE` | Convert media files between formats - video containers, audio formats, and codec transcoding | [ffmpeg-format-conversion](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-format-conversion/SKILL.md) |
-| **`ffmpeg-media-info`** | `SAFE` | Analyze media file properties - duration, resolution, bitrate, codecs, and stream information | [ffmpeg-media-info](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-media-info/SKILL.md) |
-| **`ffmpeg-video-editing`** | `SAFE` | Cut, trim, concatenate, and split video files - basic video editing operations | [ffmpeg-video-editing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-video-editing/SKILL.md) |
-| **`ffmpeg-video-filters`** | `SAFE` | Apply video filters - scale, crop, watermark, speed, blur, and visual effects | [ffmpeg-video-filters](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-video-filters/SKILL.md) |
-| **`youtube-notetaker`** | `SAFE` | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | [youtube-notetaker](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/youtube-notetaker/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3444,15 +3510,43 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="writing"></a>📂 Writing (5)
+## <a id="ai"></a>📂 Ai (5)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
-| **`bulletmind`** | `SAFE` | Convert input into clean, structured, hierarchical bullet points for summarization, note-taking, and structured thinking. | [bulletmind](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/bulletmind/SKILL.md) |
-| **`email-issue-fixer`** | `SAFE` | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the cor... | [email-issue-fixer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/email-issue-fixer/SKILL.md) |
-| **`short`** | `SAFE` | Rewrite the previous response more briefly while preserving the substance. | [short](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/short/SKILL.md) |
-| **`tech-writing-proofread`** | `SAFE` | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized... | [tech-writing-proofread](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/tech-writing-proofread/SKILL.md) |
-| **`unslop`** | `SAFE` | Post-process AI-generated text through the unslop CLI to strip AI writing patterns before publishing | [unslop](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unslop/SKILL.md) |
+| **`building-agents-with-eve`** | `SAFE` | Companion skill for the Building Agents with Eve course on Vercel Academy. Build autonomous agents with approval workflows. | [building-agents-with-eve](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/building-agents-with-eve/SKILL.md) |
+| **`filesystem-agents`** | `SAFE` | Companion skill for the Building Filesystem Agents course on Vercel Academy. Implement persistent filesystem memory for AI agents. | [filesystem-agents](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/filesystem-agents/SKILL.md) |
+| **`slack-agents`** | `SAFE` | Companion skill for the Building Slack Agents course on Vercel Academy. Scaffold, test, and deploy Slack AI bots. | [slack-agents](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/slack-agents/SKILL.md) |
+| **`two-tier-extraction`** | `SAFE` | Tiered LLM extraction pattern for large corpus processing (email archives, document dumps, transcript libraries). A utility-tier model tr... | [two-tier-extraction](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/two-tier-extraction/SKILL.md) |
+| **`weaviate-cookbooks`** | `SAFE` | Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF search, async clients, an... | [weaviate-cookbooks](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/weaviate-cookbooks/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="ecommerce"></a>📂 Ecommerce (5)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`buywhere-product-catalog`** | `SAFE` | Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents. | [buywhere-product-catalog](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/buywhere-product-catalog/SKILL.md) |
+| **`etsy-search-listings`** | `CRITICAL` | Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-search-scraper (MCP). Ne... | [etsy-search-listings](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/etsy-search-listings/SKILL.md) |
+| **`etsy-shop-sales-history`** | `CRITICAL` | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP panel snapshot). Needs a... | [etsy-shop-sales-history](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/etsy-shop-sales-history/SKILL.md) |
+| **`subscription-store`** | `SAFE` | Companion skill for the Launch a Subscription Store course on Vercel Academy. Build Stripe subscription storefronts with Next.js. | [subscription-store](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/subscription-store/SKILL.md) |
+| **`woo-guard`** | `CRITICAL` | Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and order or product logic. | [woo-guard](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/woo-guard/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="safety"></a>📂 Safety (5)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`careful`** | `SAFE` | Safety guardrails for destructive commands. (gstack) | [careful](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/careful/SKILL.md) |
+| **`data-loss-gate`** | `SAFE` | Confirmation gate before any bulk delete, cleanup, or destructive operation that could result in data loss — shell-level (rm -rf, git rm,... | [data-loss-gate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/data-loss-gate/SKILL.md) |
+| **`freeze`** | `SAFE` | Restrict file edits to a specific directory for the session. (gstack) | [freeze](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/freeze/SKILL.md) |
+| **`guard`** | `SAFE` | Full safety mode: destructive command warnings + directory-scoped edits. (gstack) | [guard](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/guard/SKILL.md) |
+| **`unfreeze`** | `SAFE` | Clear the freeze boundary set by /freeze, allowing edits to all directories again. (gstack) | [unfreeze](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/unfreeze/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3467,6 +3561,20 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`ditto`** | `CRITICAL` | Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Code, Codex, Copilot CLI, or OpenCode se... | [ditto](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ditto/SKILL.md) |
 | **`fable-safe-prompt`** | `SAFE` | Rewrite allowed prompts to reduce false-positive safety triggers without bypassing policy or changing intent. | [fable-safe-prompt](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/fable-safe-prompt/SKILL.md) |
 | **`zipai-optimizer`** | `SAFE` | Ultra-dense token optimizer skill for prompt caching, log pruning, AST-based inspection, and minified JSON payloads. | [zipai-optimizer](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/zipai-optimizer/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="education"></a>📂 Education (5)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`examprep-ai`** | `SAFE` | Exam preparation assistant that converts syllabi, past papers, or notes into a ranked High Score Roadmap. Covers theory, numericals, MCQs... | [examprep-ai](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/examprep-ai/SKILL.md) |
+| **`learn`** | `SAFE` | Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercise... | [learn](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/learn/SKILL.md) |
+| **`lesson-generator`** | `SAFE` | Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links. | [lesson-generator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/lesson-generator/SKILL.md) |
+| **`puzzle-activity-planner`** | `SAFE` | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links | [puzzle-activity-planner](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/puzzle-activity-planner/SKILL.md) |
+| **`teach`** | `SAFE` | Teach the user a new skill or concept, within this workspace. | [teach](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/teach/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3499,19 +3607,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="product"></a>📂 Product (4)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`before-you-build`** | `SAFE` | Review product risk before coding by checking demand, alternatives, channels, switching costs, and failure signals. | [before-you-build](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/before-you-build/SKILL.md) |
-| **`idea-autopsy`** | `CRITICAL` | Autopsy a business idea before you build it: kill-list check, five hard filters, a free-AI one-prompt test, live ad-market verification, ... | [idea-autopsy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/idea-autopsy/SKILL.md) |
-| **`product-decision-agent`** | `SAFE` | 中文产品决策 Agent。用于需求优先级、Roadmap、增长、留存、运营、数据异常、A/B Test、项目延期和跨团队协作；先判断事实、阶段、核心阻塞与主导机制，再给出下一步、停止清单和切换条件。默认中文，不引用原文或讲历史。 | [product-decision-agent](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/product-decision-agent/SKILL.md) |
-| **`shopify-review-triage`** | `NONE` | Turn public 1-3-star Shopify App Store review rows into a P0-P3 triage brief: incident risk, repeated friction, pricing confusion, featur... | [shopify-review-triage](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/shopify-review-triage/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
 ## <a id="debugging"></a>📂 Debugging (4)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3520,19 +3615,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`diagnose-android-overheating`** | `CRITICAL` | Use when diagnosing Android overheating, idle heat, thermal throttling, charging or radio heat, or abnormal battery drain with read-only ... | [diagnose-android-overheating](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/diagnose-android-overheating/SKILL.md) |
 | **`logic-locate`** | `SAFE` | Locate the root cause of a CONFIRMED failure via backward-then-forward semi-formal tracing. | [logic-locate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/logic-locate/SKILL.md) |
 | **`phase-gated-debugging`** | `SAFE` | Use when debugging any bug. Enforces a 5-phase protocol where code edits are blocked until root cause is confirmed. Prevents premature fi... | [phase-gated-debugging](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/phase-gated-debugging/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="ecommerce"></a>📂 Ecommerce (4)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`buywhere-product-catalog`** | `SAFE` | Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents. | [buywhere-product-catalog](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/buywhere-product-catalog/SKILL.md) |
-| **`etsy-search-listings`** | `CRITICAL` | Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-search-scraper (MCP). Ne... | [etsy-search-listings](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/etsy-search-listings/SKILL.md) |
-| **`etsy-shop-sales-history`** | `CRITICAL` | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP panel snapshot). Needs a... | [etsy-shop-sales-history](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/etsy-shop-sales-history/SKILL.md) |
-| **`woo-guard`** | `CRITICAL` | Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and order or product logic. | [woo-guard](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/woo-guard/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3612,6 +3694,18 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="orchestration"></a>📂 Orchestration (3)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`autoplan`** | `SAFE` | Auto-review pipeline — reads the full CEO, design, eng, and DX review skills from disk and runs them sequentially with auto-decisions usi... | [autoplan](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/autoplan/SKILL.md) |
+| **`minion-orchestrator`** | `SAFE` | Unified Minions skill for both deterministic shell jobs and LLM subagent orchestration. Replaces the older `gbrain-jobs` routing intent. ... | [minion-orchestrator](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/minion-orchestrator/SKILL.md) |
+| **`polis-protocol`** | `CRITICAL` | Coordinate multi-vendor AI agents as a self-improving team — a learning router assigns work by track record and citizens can amend the pr... | [polis-protocol](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/polis-protocol/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="business-strategy"></a>📂 Business-Strategy (3)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3643,6 +3737,18 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | **`nexrad-mosaic-construction`** | `SAFE` | Construct a quality-aware NEXRAD multi-radar mosaic from aligned single-site products with explicit coverage, beam geometry, quality weig... | [nexrad-mosaic-construction](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/nexrad-mosaic-construction/SKILL.md) |
 | **`nexrad-radar-visualization`** | `SAFE` | Plot NEXRAD Level II/III site scans and decoded radar mosaics with correct radar geometry, map grids, units, quality masks, timestamps, a... | [nexrad-radar-visualization](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/nexrad-radar-visualization/SKILL.md) |
 | **`radar-satellite-analysis`** | `SAFE` | Interpret weather radar and satellite observations by validating product metadata and geometry, deriving storm and cloud structures, trac... | [radar-satellite-analysis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/radar-satellite-analysis/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="qa"></a>📂 Qa (3)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`qa`** | `SAFE` | Fix browser/API/CLI/job/worker/webhook bugs. (gstack) | [qa](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/qa/SKILL.md) |
+| **`qa-only`** | `SAFE` | Report browser/API/CLI/job/worker/webhook bugs. (gstack) | [qa-only](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/qa-only/SKILL.md) |
+| **`test-audit`** | `SAFE` | Find low-value or duplicate tests and the test-only code they keep alive. (gstack) | [test-audit](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/test-audit/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3681,6 +3787,39 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="management"></a>📂 Management (2)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`briefing`** | `SAFE` | Compile daily briefing with meeting context, active deals, and citation tracking | [briefing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/briefing/SKILL.md) |
+| **`retro`** | `SAFE` | Weekly engineering retrospective. (gstack) | [retro](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/retro/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="browser"></a>📂 Browser (2)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`browse`** | `SAFE` | Drive a real browser through Aside: open a page, read it, click through a flow, take screenshots, check console errors. (gstack) | [browse](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/browse/SKILL.md) |
+| **`scrape`** | `SAFE` | Pull data from a web page through the Aside browser — your real, already signed-in sessions. (gstack) | [scrape](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/scrape/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="documentation"></a>📂 Documentation (2)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`document-generate`** | `SAFE` | Generate missing documentation from scratch for a feature, module, or entire project. (gstack) | [document-generate](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/document-generate/SKILL.md) |
+| **`document-release`** | `SAFE` | Release documentation audit. (gstack) | [document-release](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/document-release/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="quality"></a>📂 Quality (2)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3709,6 +3848,17 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | :--- | :---: | :--- | :---: |
 | **`ffmpeg-audio-processing`** | `SAFE` | Extract, normalize, mix, and process audio tracks - audio manipulation and analysis | [ffmpeg-audio-processing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-audio-processing/SKILL.md) |
 | **`text-to-speech`** | `SAFE` | Practical mastering steps for TTS audio: cleanup, loudness normalization, alignment, and delivery specs. | [text-to-speech](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/text-to-speech/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="release"></a>📂 Release (2)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`land-and-deploy`** | `SAFE` | Land and deploy workflow. (gstack) | [land-and-deploy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/land-and-deploy/SKILL.md) |
+| **`ship`** | `SAFE` | Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR. (gstack) | [ship](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ship/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3747,6 +3897,26 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="learning"></a>📂 Learning (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`academy`** | `SAFE` | Interactive learning companion and curriculum guide for Vercel Academy courses and agent architectures. | [academy](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/academy/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="api"></a>📂 Api (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`agent-friendly-apis`** | `SAFE` | Companion skill for the Agent-Friendly APIs course on Vercel Academy. Design APIs optimized for LLM agent calling. | [agent-friendly-apis](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/agent-friendly-apis/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="observability"></a>📂 Observability (1)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3762,6 +3932,16 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
 | **`android-cli`** | `CRITICAL` | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `and... | [android-cli](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/android-cli/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="general"></a>📂 General (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`antigravity-agent-manager`** | `CRITICAL` | Configure and orchestrate parallel agents using the standalone Antigravity 2.0 Agent Manager and Antigravity IDE. | [antigravity-agent-manager](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/antigravity-agent-manager/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3807,11 +3987,51 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="evaluation"></a>📂 Evaluation (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`eval-plan`** | `SAFE` | Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table g... | [eval-plan](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/eval-plan/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="coding"></a>📂 Coding (1)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
 | **`faf-expert`** | `SAFE` | Advanced .faf (Foundational AI-context Format) specialist. IANA-registered format, MCP server config, championship scoring, bi-directiona... | [faf-expert](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/faf-expert/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="image"></a>📂 Image (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`ffmpeg-image-processing`** | `SAFE` | Image format conversion, animated GIF creation with two-pass color palette generation, thumbnail extraction, and sprite sheets. | [ffmpeg-image-processing](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/ffmpeg-image-processing/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="discovery"></a>📂 Discovery (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`find-skills`** | `SAFE` | Helps users discover and install agent skills when asking how to accomplish tasks or find specialized tools. | [find-skills](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/find-skills/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="tooling"></a>📂 Tooling (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`frontmatter-guard`** | `SAFE` | Validate and auto-repair YAML frontmatter on brain pages. Catches malformed pages before they enter the brain (missing closing ---, neste... | [frontmatter-guard](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/frontmatter-guard/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3837,6 +4057,16 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
+## <a id="publishing"></a>📂 Publishing (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`make-pdf`** | `SAFE` | Turn any markdown file into a publication-quality PDF. (gstack) | [make-pdf](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/make-pdf/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
 ## <a id="pentest-tools"></a>📂 Pentest-Tools (1)
 
 | Skill Name | Risk | Description | Repo Source |
@@ -3847,21 +4077,21 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 
 ---
 
-## <a id="orchestration"></a>📂 Orchestration (1)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`polis-protocol`** | `CRITICAL` | Coordinate multi-vendor AI agents as a self-improving team — a learning router assigns work by track record and citizens can amend the pr... | [polis-protocol](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/polis-protocol/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
 ## <a id="office-productivity"></a>📂 Office-Productivity (1)
 
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
 | **`pptx-deck-creation`** | `CRITICAL` | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks. | [pptx-deck-creation](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/pptx-deck-creation/SKILL.md) |
+
+[🔼 Back to Top](#-agentic-skills-catalog)
+
+---
+
+## <a id="deployment"></a>📂 Deployment (1)
+
+| Skill Name | Risk | Description | Repo Source |
+| :--- | :---: | :--- | :---: |
+| **`python-on-vercel`** | `SAFE` | Companion skill for the Python on Vercel course on Vercel Academy. Deploy FastAPI backend and Next.js frontend on a single domain. | [python-on-vercel](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/python-on-vercel/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 
@@ -3972,16 +4202,6 @@ Skills are formatted following the Agent Skill Specification with valid YAML fro
 | Skill Name | Risk | Description | Repo Source |
 | :--- | :---: | :--- | :---: |
 | **`vscode-extension-guide-en`** | `SAFE` | Guide for VS Code extension development from scaffolding to Marketplace publication | [vscode-extension-guide-en](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/vscode-extension-guide-en/SKILL.md) |
-
-[🔼 Back to Top](#-agentic-skills-catalog)
-
----
-
-## <a id="ai"></a>📂 Ai (1)
-
-| Skill Name | Risk | Description | Repo Source |
-| :--- | :---: | :--- | :---: |
-| **`weaviate-cookbooks`** | `SAFE` | Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF search, async clients, an... | [weaviate-cookbooks](https://github.com/moneymakershorts7-bit/agentic-awesome-skills/tree/main/skills/weaviate-cookbooks/SKILL.md) |
 
 [🔼 Back to Top](#-agentic-skills-catalog)
 

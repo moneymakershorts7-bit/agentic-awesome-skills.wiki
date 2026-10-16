@@ -1,6 +1,6 @@
 # 🔒 Security, Safety & Auditing Policies
 
-Security is a first-class requirement across all **2,798** skills in this repository.
+Security is a first-class requirement across all **2,868** skills in this repository.
 
 ---
 
