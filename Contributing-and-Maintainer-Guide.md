@@ -15,7 +15,7 @@ description: Concise, action-oriented explanation of what this skill does and wh
 license: MIT
 risk: safe
 source: community
-date_added: '2026-11-04'
+date_added: '2026-11-05'
 allowed-tools:
   - Read
   - Write
